@@ -1,0 +1,361 @@
+client_id,kpi_name,definition_gap,lineage_gap,owner_confirmed,stale,uses_excel_lookup,last_reviewed_days,client_name,service_package,primary_bi_tool,backlog_score
+FRC017,Dashboard Refresh SLA,True,True,False,True,True,117,Client 017,Growth Optimization,Power BI,100.5
+FRC028,Refund Rate,True,True,False,True,False,207,Client 028,Growth Optimization,Looker Studio,96.0
+FRC004,ROAS,True,True,False,True,False,204,Client 004,Managed Performance,Tableau,96.0
+FRC034,CAC,True,True,False,True,False,209,Client 034,Managed Performance,Tableau,96.0
+FRC013,Lead Submit Rate,True,True,False,True,False,193,Client 013,Analytics Foundation,Tableau,96.0
+FRC021,Lead Submit Rate,True,True,False,True,False,150,Client 021,Analytics Foundation,Looker Studio,94.33
+FRC010,Sessions,True,True,False,True,False,114,Client 010,Analytics Foundation,Power BI,92.33
+FRC020,ROAS,True,True,False,True,False,113,Client 020,Growth Optimization,Looker Studio,92.28
+FRC001,Refund Rate,True,True,True,True,True,182,Client 001,Growth Optimization,Excel Workbook,86.0
+FRC010,Refund Rate,True,True,True,True,True,185,Client 010,Analytics Foundation,Power BI,86.0
+FRC016,CAC,True,True,True,True,True,185,Client 016,Growth Optimization,Looker Studio,86.0
+FRC022,ROAS,True,True,True,True,True,132,Client 022,Growth Optimization,Looker Studio,83.33
+FRC001,Qualified Pipeline,True,True,True,True,True,130,Client 001,Growth Optimization,Excel Workbook,83.22
+FRC024,Purchase Conversion Rate,True,True,True,True,True,112,Client 024,Analytics Foundation,Power BI,82.22
+FRC027,Lead Submit Rate,True,False,False,True,True,209,Client 027,Managed Performance,Excel Workbook,80.0
+FRC031,CAC,True,True,True,True,False,180,Client 031,Managed Performance,Excel Workbook,78.0
+FRC022,Order Match Rate,True,True,True,True,False,183,Client 022,Growth Optimization,Looker Studio,78.0
+FRC018,Qualified Pipeline,True,True,True,True,False,193,Client 018,Growth Optimization,Looker Studio,78.0
+FRC032,Qualified Pipeline,True,True,True,True,False,209,Client 032,Growth Optimization,Power BI,78.0
+FRC024,Dashboard Refresh SLA,True,True,True,True,False,186,Client 024,Analytics Foundation,Power BI,78.0
+FRC027,Refund Rate,True,True,True,True,False,180,Client 027,Managed Performance,Excel Workbook,78.0
+FRC025,Purchase Conversion Rate,True,True,True,True,False,214,Client 025,Analytics Foundation,Looker Studio,78.0
+FRC013,Dashboard Refresh SLA,True,True,True,True,False,202,Client 013,Analytics Foundation,Tableau,78.0
+FRC033,Qualified Pipeline,True,True,True,True,False,209,Client 033,Analytics Foundation,Tableau,78.0
+FRC015,Qualified Pipeline,True,True,True,True,False,172,Client 015,Managed Performance,Looker Studio,77.56
+FRC007,Order Match Rate,True,True,True,True,False,171,Client 007,Managed Performance,Excel Workbook,77.5
+FRC026,Qualified Pipeline,True,True,True,True,False,168,Client 026,Growth Optimization,Looker Studio,77.33
+FRC021,ROAS,True,True,True,True,False,166,Client 021,Analytics Foundation,Looker Studio,77.22
+FRC029,Refund Rate,True,True,True,True,False,162,Client 029,Analytics Foundation,Looker Studio,77.0
+FRC022,Sessions,True,True,True,True,False,147,Client 022,Growth Optimization,Looker Studio,76.17
+FRC002,Lead Submit Rate,True,True,True,True,False,145,Client 002,Growth Optimization,Looker Studio,76.06
+FRC015,Dashboard Refresh SLA,True,True,True,True,False,137,Client 015,Managed Performance,Looker Studio,75.61
+FRC001,Lead Submit Rate,False,True,False,True,True,167,Client 001,Growth Optimization,Excel Workbook,75.28
+FRC005,Qualified Pipeline,True,True,True,True,False,129,Client 005,Growth Optimization,Power BI,75.17
+FRC030,Order Match Rate,True,True,True,True,False,127,Client 030,Analytics Foundation,Tableau,75.06
+FRC032,CAC,True,True,True,True,False,126,Client 032,Growth Optimization,Power BI,75.0
+FRC015,Sessions,True,True,False,False,False,81,Client 015,Managed Performance,Looker Studio,74.5
+FRC035,Lead Submit Rate,True,True,False,False,False,81,Client 035,Growth Optimization,Looker Studio,74.5
+FRC003,CAC,True,True,True,True,False,116,Client 003,Analytics Foundation,Tableau,74.44
+FRC018,Purchase Conversion Rate,True,True,True,True,False,115,Client 018,Growth Optimization,Looker Studio,74.39
+FRC001,Dashboard Refresh SLA,True,True,True,True,False,97,Client 001,Growth Optimization,Excel Workbook,73.39
+FRC001,CAC,True,True,False,False,False,46,Client 001,Growth Optimization,Excel Workbook,72.56
+FRC021,Purchase Conversion Rate,True,False,False,True,False,181,Client 021,Analytics Foundation,Looker Studio,72.0
+FRC003,Lead Submit Rate,True,False,False,True,False,200,Client 003,Analytics Foundation,Tableau,72.0
+FRC033,Order Match Rate,True,False,False,True,False,205,Client 033,Analytics Foundation,Tableau,72.0
+FRC010,CAC,True,False,False,True,False,184,Client 010,Analytics Foundation,Power BI,72.0
+FRC010,Lead Submit Rate,True,False,False,True,False,178,Client 010,Analytics Foundation,Power BI,71.89
+FRC014,Revenue,True,True,False,False,False,32,Client 014,Growth Optimization,Power BI,71.78
+FRC033,Refund Rate,True,False,False,True,False,168,Client 033,Analytics Foundation,Tableau,71.33
+FRC024,ROAS,True,False,False,True,False,160,Client 024,Analytics Foundation,Power BI,70.89
+FRC027,CAC,True,False,False,True,False,146,Client 027,Managed Performance,Excel Workbook,70.11
+FRC013,ROAS,True,False,False,True,False,138,Client 013,Analytics Foundation,Tableau,69.67
+FRC025,Qualified Pipeline,True,False,False,True,False,130,Client 025,Analytics Foundation,Looker Studio,69.22
+FRC033,Lead Submit Rate,False,True,False,True,False,205,Client 033,Analytics Foundation,Tableau,68.0
+FRC015,Purchase Conversion Rate,False,True,False,True,False,198,Client 015,Managed Performance,Looker Studio,68.0
+FRC004,Qualified Pipeline,False,True,False,True,False,184,Client 004,Managed Performance,Tableau,68.0
+FRC003,ROAS,True,False,False,True,False,108,Client 003,Analytics Foundation,Tableau,68.0
+FRC027,Order Match Rate,False,True,False,True,False,207,Client 027,Managed Performance,Excel Workbook,68.0
+FRC024,Revenue,False,True,False,True,False,191,Client 024,Analytics Foundation,Power BI,68.0
+FRC018,Sessions,True,False,False,True,False,100,Client 018,Growth Optimization,Looker Studio,67.56
+FRC026,Revenue,False,True,False,True,False,155,Client 026,Growth Optimization,Looker Studio,66.61
+FRC025,CAC,False,True,False,True,False,152,Client 025,Analytics Foundation,Looker Studio,66.44
+FRC001,Sessions,False,True,False,True,False,110,Client 001,Growth Optimization,Excel Workbook,64.11
+FRC005,Dashboard Refresh SLA,True,True,True,False,True,68,Client 005,Growth Optimization,Power BI,63.78
+FRC025,Revenue,True,True,True,False,True,61,Client 025,Analytics Foundation,Looker Studio,63.39
+FRC009,Revenue,True,True,True,False,True,52,Client 009,Growth Optimization,Power BI,62.89
+FRC006,Lead Submit Rate,True,False,True,True,True,201,Client 006,Growth Optimization,Excel Workbook,62.0
+FRC028,CAC,True,False,True,True,True,173,Client 028,Growth Optimization,Looker Studio,61.61
+FRC017,Purchase Conversion Rate,True,False,True,True,True,166,Client 017,Growth Optimization,Power BI,61.22
+FRC003,Revenue,True,False,True,True,True,165,Client 003,Analytics Foundation,Tableau,61.17
+FRC036,Qualified Pipeline,True,False,True,True,True,151,Client 036,Growth Optimization,Looker Studio,60.39
+FRC004,Revenue,True,False,True,True,True,144,Client 004,Managed Performance,Tableau,60.0
+FRC014,Dashboard Refresh SLA,True,False,True,True,True,135,Client 014,Growth Optimization,Power BI,59.5
+FRC014,Refund Rate,True,False,True,True,True,118,Client 014,Growth Optimization,Power BI,58.56
+FRC035,Refund Rate,True,False,True,True,True,113,Client 035,Growth Optimization,Looker Studio,58.28
+FRC002,Sessions,True,False,True,True,True,112,Client 002,Growth Optimization,Looker Studio,58.22
+FRC033,Dashboard Refresh SLA,False,True,True,True,True,183,Client 033,Analytics Foundation,Tableau,58.0
+FRC013,Qualified Pipeline,False,True,True,True,True,203,Client 013,Analytics Foundation,Tableau,58.0
+FRC009,Dashboard Refresh SLA,False,True,True,True,True,208,Client 009,Growth Optimization,Power BI,58.0
+FRC031,Lead Submit Rate,False,True,True,True,True,211,Client 031,Managed Performance,Excel Workbook,58.0
+FRC030,Purchase Conversion Rate,False,True,True,True,True,219,Client 030,Analytics Foundation,Tableau,58.0
+FRC016,Qualified Pipeline,False,True,True,True,True,210,Client 016,Growth Optimization,Looker Studio,58.0
+FRC036,Purchase Conversion Rate,True,False,True,True,True,106,Client 036,Growth Optimization,Looker Studio,57.89
+FRC016,Purchase Conversion Rate,True,False,False,False,True,69,Client 016,Growth Optimization,Looker Studio,57.83
+FRC012,Sessions,True,False,True,True,True,105,Client 012,Analytics Foundation,Excel Workbook,57.83
+FRC035,Dashboard Refresh SLA,False,True,True,True,True,171,Client 035,Growth Optimization,Looker Studio,57.5
+FRC027,Qualified Pipeline,False,True,True,True,True,170,Client 027,Managed Performance,Excel Workbook,57.44
+FRC014,CAC,True,True,True,False,False,88,Client 014,Growth Optimization,Power BI,56.89
+FRC034,Purchase Conversion Rate,True,True,True,False,False,87,Client 034,Managed Performance,Tableau,56.83
+FRC034,Refund Rate,True,True,True,False,False,84,Client 034,Managed Performance,Tableau,56.67
+FRC017,Order Match Rate,True,True,True,False,False,80,Client 017,Growth Optimization,Power BI,56.44
+FRC026,Dashboard Refresh SLA,True,True,True,False,False,72,Client 026,Growth Optimization,Looker Studio,56.0
+FRC011,Purchase Conversion Rate,True,True,True,False,False,66,Client 011,Managed Performance,Power BI,55.67
+FRC019,CAC,True,True,True,False,False,65,Client 019,Growth Optimization,Looker Studio,55.61
+FRC034,ROAS,True,True,True,False,False,62,Client 034,Managed Performance,Tableau,55.44
+FRC035,CAC,True,True,True,False,False,62,Client 035,Growth Optimization,Looker Studio,55.44
+FRC032,Refund Rate,True,True,True,False,False,59,Client 032,Growth Optimization,Power BI,55.28
+FRC007,Lead Submit Rate,True,True,True,False,False,53,Client 007,Managed Performance,Excel Workbook,54.94
+FRC008,CAC,True,True,True,False,False,39,Client 008,Growth Optimization,Looker Studio,54.17
+FRC034,Lead Submit Rate,True,False,True,True,False,202,Client 034,Managed Performance,Tableau,54.0
+FRC032,ROAS,True,False,True,True,False,212,Client 032,Growth Optimization,Power BI,54.0
+FRC006,Order Match Rate,True,False,True,True,False,187,Client 006,Growth Optimization,Excel Workbook,54.0
+FRC004,Purchase Conversion Rate,True,False,True,True,False,206,Client 004,Managed Performance,Tableau,54.0
+FRC029,Order Match Rate,True,False,True,True,False,215,Client 029,Analytics Foundation,Looker Studio,54.0
+FRC017,Sessions,True,False,True,True,False,185,Client 017,Growth Optimization,Power BI,54.0
+FRC009,Lead Submit Rate,True,False,True,True,False,181,Client 009,Growth Optimization,Power BI,54.0
+FRC009,Purchase Conversion Rate,True,False,True,True,False,208,Client 009,Growth Optimization,Power BI,54.0
+FRC023,Qualified Pipeline,True,False,True,True,False,193,Client 023,Growth Optimization,Excel Workbook,54.0
+FRC011,Dashboard Refresh SLA,True,False,True,True,False,178,Client 011,Managed Performance,Power BI,53.89
+FRC005,Order Match Rate,True,False,True,True,False,177,Client 005,Growth Optimization,Power BI,53.83
+FRC015,Refund Rate,True,False,True,True,False,175,Client 015,Managed Performance,Looker Studio,53.72
+FRC002,Revenue,False,True,False,False,True,53,Client 002,Growth Optimization,Looker Studio,52.94
+FRC019,ROAS,True,False,True,True,False,158,Client 019,Growth Optimization,Looker Studio,52.78
+FRC007,Dashboard Refresh SLA,True,False,True,True,False,156,Client 007,Managed Performance,Excel Workbook,52.67
+FRC004,Dashboard Refresh SLA,False,True,False,False,True,45,Client 004,Managed Performance,Tableau,52.5
+FRC010,Revenue,False,True,False,False,True,44,Client 010,Analytics Foundation,Power BI,52.44
+FRC033,CAC,True,False,True,True,False,152,Client 033,Analytics Foundation,Tableau,52.44
+FRC030,Refund Rate,True,False,True,True,False,149,Client 030,Analytics Foundation,Tableau,52.28
+FRC017,Lead Submit Rate,False,True,False,False,True,40,Client 017,Growth Optimization,Power BI,52.22
+FRC011,Refund Rate,True,False,True,True,False,146,Client 011,Managed Performance,Power BI,52.11
+FRC022,Refund Rate,False,True,False,False,True,36,Client 022,Growth Optimization,Looker Studio,52.0
+FRC007,CAC,True,False,True,True,False,143,Client 007,Managed Performance,Excel Workbook,51.94
+FRC009,Order Match Rate,True,False,True,True,False,142,Client 009,Growth Optimization,Power BI,51.89
+FRC028,Dashboard Refresh SLA,True,False,True,True,False,137,Client 028,Growth Optimization,Looker Studio,51.61
+FRC036,Order Match Rate,True,False,True,True,False,136,Client 036,Growth Optimization,Looker Studio,51.56
+FRC029,Qualified Pipeline,True,False,True,True,False,136,Client 029,Analytics Foundation,Looker Studio,51.56
+FRC035,ROAS,True,False,True,True,False,133,Client 035,Growth Optimization,Looker Studio,51.39
+FRC025,Order Match Rate,True,False,True,True,False,126,Client 025,Analytics Foundation,Looker Studio,51.0
+FRC028,Sessions,True,False,True,True,False,124,Client 028,Growth Optimization,Looker Studio,50.89
+FRC029,Purchase Conversion Rate,True,False,True,True,False,118,Client 029,Analytics Foundation,Looker Studio,50.56
+FRC030,Sessions,True,False,False,False,False,81,Client 030,Analytics Foundation,Tableau,50.5
+FRC024,Qualified Pipeline,True,False,True,True,False,116,Client 024,Analytics Foundation,Power BI,50.44
+FRC017,ROAS,True,False,True,True,False,115,Client 017,Growth Optimization,Power BI,50.39
+FRC016,Refund Rate,True,False,True,True,False,115,Client 016,Growth Optimization,Looker Studio,50.39
+FRC023,Sessions,True,False,True,True,False,114,Client 023,Growth Optimization,Excel Workbook,50.33
+FRC013,CAC,True,False,False,False,False,74,Client 013,Analytics Foundation,Tableau,50.11
+FRC007,Revenue,False,True,True,True,False,181,Client 007,Managed Performance,Excel Workbook,50.0
+FRC030,Lead Submit Rate,False,True,True,True,False,211,Client 030,Analytics Foundation,Tableau,50.0
+FRC018,Order Match Rate,False,True,True,True,False,198,Client 018,Growth Optimization,Looker Studio,50.0
+FRC031,Sessions,False,True,True,True,False,216,Client 031,Managed Performance,Excel Workbook,50.0
+FRC002,Qualified Pipeline,False,True,True,True,False,182,Client 002,Growth Optimization,Looker Studio,50.0
+FRC019,Lead Submit Rate,False,True,True,True,False,216,Client 019,Growth Optimization,Looker Studio,50.0
+FRC004,CAC,False,True,True,True,False,195,Client 004,Managed Performance,Tableau,50.0
+FRC012,Qualified Pipeline,True,False,True,True,False,108,Client 012,Analytics Foundation,Excel Workbook,50.0
+FRC011,ROAS,False,True,True,True,False,203,Client 011,Managed Performance,Power BI,50.0
+FRC032,Revenue,False,True,True,True,False,206,Client 032,Growth Optimization,Power BI,50.0
+FRC006,Qualified Pipeline,False,True,True,True,False,216,Client 006,Growth Optimization,Excel Workbook,50.0
+FRC016,Lead Submit Rate,False,True,True,True,False,176,Client 016,Growth Optimization,Looker Studio,49.78
+FRC014,Lead Submit Rate,True,False,True,True,False,101,Client 014,Growth Optimization,Power BI,49.61
+FRC032,Sessions,True,False,True,True,False,97,Client 032,Growth Optimization,Power BI,49.39
+FRC026,CAC,True,False,False,False,False,61,Client 026,Growth Optimization,Looker Studio,49.39
+FRC024,Sessions,True,False,True,True,False,94,Client 024,Analytics Foundation,Power BI,49.22
+FRC011,Revenue,False,True,True,True,False,166,Client 011,Managed Performance,Power BI,49.22
+FRC024,Lead Submit Rate,False,True,True,True,False,164,Client 024,Analytics Foundation,Power BI,49.11
+FRC022,CAC,True,False,True,True,False,91,Client 022,Growth Optimization,Looker Studio,49.06
+FRC017,Qualified Pipeline,False,True,True,True,False,157,Client 017,Growth Optimization,Power BI,48.72
+FRC012,Refund Rate,False,True,True,True,False,157,Client 012,Analytics Foundation,Excel Workbook,48.72
+FRC015,Revenue,True,False,False,False,False,46,Client 015,Managed Performance,Looker Studio,48.56
+FRC031,ROAS,False,True,True,True,False,154,Client 031,Managed Performance,Excel Workbook,48.56
+FRC001,Purchase Conversion Rate,False,True,True,True,False,153,Client 001,Growth Optimization,Excel Workbook,48.5
+FRC015,ROAS,False,True,True,True,False,149,Client 015,Managed Performance,Looker Studio,48.28
+FRC023,ROAS,False,True,True,True,False,149,Client 023,Growth Optimization,Excel Workbook,48.28
+FRC017,Refund Rate,False,True,True,True,False,147,Client 017,Growth Optimization,Power BI,48.17
+FRC018,Revenue,False,True,True,True,False,147,Client 018,Growth Optimization,Looker Studio,48.17
+FRC011,Sessions,False,True,True,True,False,145,Client 011,Managed Performance,Power BI,48.06
+FRC012,ROAS,True,False,False,False,False,37,Client 012,Analytics Foundation,Excel Workbook,48.06
+FRC008,Revenue,False,False,False,True,True,97,Client 008,Growth Optimization,Looker Studio,47.39
+FRC007,ROAS,True,False,False,False,False,25,Client 007,Managed Performance,Excel Workbook,47.39
+FRC022,Lead Submit Rate,True,False,False,False,False,24,Client 022,Growth Optimization,Looker Studio,47.33
+FRC031,Purchase Conversion Rate,False,True,True,True,False,129,Client 031,Managed Performance,Excel Workbook,47.17
+FRC018,CAC,True,False,False,False,False,20,Client 018,Growth Optimization,Looker Studio,47.11
+FRC034,Revenue,False,True,True,True,False,125,Client 034,Managed Performance,Tableau,46.94
+FRC003,Sessions,True,False,False,False,False,16,Client 003,Analytics Foundation,Tableau,46.89
+FRC034,Dashboard Refresh SLA,False,True,False,False,False,88,Client 034,Managed Performance,Tableau,46.89
+FRC009,Refund Rate,True,False,False,False,False,14,Client 009,Growth Optimization,Power BI,46.78
+FRC002,Order Match Rate,False,True,True,True,False,117,Client 002,Growth Optimization,Looker Studio,46.5
+FRC008,Lead Submit Rate,False,True,True,True,False,116,Client 008,Growth Optimization,Looker Studio,46.44
+FRC004,Refund Rate,False,True,True,True,False,116,Client 004,Managed Performance,Tableau,46.44
+FRC011,Order Match Rate,False,True,True,True,False,115,Client 011,Managed Performance,Power BI,46.39
+FRC021,Qualified Pipeline,False,True,False,False,False,78,Client 021,Analytics Foundation,Looker Studio,46.33
+FRC029,Revenue,False,True,True,True,False,113,Client 029,Analytics Foundation,Looker Studio,46.28
+FRC002,CAC,False,True,True,True,False,111,Client 002,Growth Optimization,Looker Studio,46.17
+FRC014,Qualified Pipeline,False,True,True,True,False,107,Client 014,Growth Optimization,Power BI,45.94
+FRC007,Refund Rate,False,True,True,True,False,105,Client 007,Managed Performance,Excel Workbook,45.83
+FRC006,Dashboard Refresh SLA,False,True,True,True,False,103,Client 006,Growth Optimization,Excel Workbook,45.72
+FRC021,CAC,False,True,True,True,False,103,Client 021,Analytics Foundation,Looker Studio,45.72
+FRC019,Sessions,False,True,True,True,False,100,Client 019,Growth Optimization,Looker Studio,45.56
+FRC036,ROAS,False,True,False,False,False,50,Client 036,Growth Optimization,Looker Studio,44.78
+FRC020,Order Match Rate,False,False,False,True,False,188,Client 020,Growth Optimization,Looker Studio,44.0
+FRC020,CAC,False,False,False,True,False,191,Client 020,Growth Optimization,Looker Studio,44.0
+FRC002,Refund Rate,False,False,False,True,False,178,Client 002,Growth Optimization,Looker Studio,43.89
+FRC010,Order Match Rate,False,True,False,False,False,17,Client 010,Analytics Foundation,Power BI,42.94
+FRC036,Revenue,False,True,False,False,False,17,Client 036,Growth Optimization,Looker Studio,42.94
+FRC035,Sessions,False,False,False,True,False,159,Client 035,Growth Optimization,Looker Studio,42.83
+FRC001,Revenue,False,True,False,False,False,13,Client 001,Growth Optimization,Excel Workbook,42.72
+FRC022,Purchase Conversion Rate,False,True,False,False,False,6,Client 022,Growth Optimization,Looker Studio,42.33
+FRC008,Qualified Pipeline,False,False,False,True,False,139,Client 008,Growth Optimization,Looker Studio,41.72
+FRC006,ROAS,False,False,False,True,False,137,Client 006,Growth Optimization,Excel Workbook,41.61
+FRC006,Sessions,True,False,True,False,True,79,Client 006,Growth Optimization,Excel Workbook,40.39
+FRC008,Dashboard Refresh SLA,True,False,True,False,True,74,Client 008,Growth Optimization,Looker Studio,40.11
+FRC010,ROAS,False,False,False,True,False,110,Client 010,Analytics Foundation,Power BI,40.11
+FRC031,Order Match Rate,True,False,True,False,True,70,Client 031,Managed Performance,Excel Workbook,39.89
+FRC016,Sessions,False,False,False,True,False,102,Client 016,Growth Optimization,Looker Studio,39.67
+FRC036,Refund Rate,True,False,True,False,True,60,Client 036,Growth Optimization,Looker Studio,39.33
+FRC029,CAC,True,False,True,False,True,52,Client 029,Analytics Foundation,Looker Studio,38.89
+FRC005,Revenue,True,False,True,False,True,39,Client 005,Growth Optimization,Power BI,38.17
+FRC028,Lead Submit Rate,False,True,True,False,True,89,Client 028,Growth Optimization,Looker Studio,36.94
+FRC020,Revenue,False,True,True,False,True,77,Client 020,Growth Optimization,Looker Studio,36.28
+FRC010,Qualified Pipeline,False,True,True,False,True,72,Client 010,Analytics Foundation,Power BI,36.0
+FRC014,ROAS,False,True,True,False,True,64,Client 014,Growth Optimization,Power BI,35.56
+FRC020,Refund Rate,False,True,True,False,True,42,Client 020,Growth Optimization,Looker Studio,34.33
+FRC035,Purchase Conversion Rate,False,True,True,False,True,41,Client 035,Growth Optimization,Looker Studio,34.28
+FRC031,Revenue,False,False,True,True,True,200,Client 031,Managed Performance,Excel Workbook,34.0
+FRC006,Refund Rate,False,False,True,True,True,191,Client 006,Growth Optimization,Excel Workbook,34.0
+FRC023,Refund Rate,False,False,True,True,True,187,Client 023,Growth Optimization,Excel Workbook,34.0
+FRC008,ROAS,False,False,True,True,True,209,Client 008,Growth Optimization,Looker Studio,34.0
+FRC007,Purchase Conversion Rate,False,False,True,True,True,187,Client 007,Managed Performance,Excel Workbook,34.0
+FRC030,ROAS,False,False,True,True,True,172,Client 030,Analytics Foundation,Tableau,33.56
+FRC026,ROAS,False,True,True,False,True,22,Client 026,Growth Optimization,Looker Studio,33.22
+FRC003,Order Match Rate,False,True,True,False,True,21,Client 003,Analytics Foundation,Tableau,33.17
+FRC021,Order Match Rate,True,False,True,False,False,89,Client 021,Analytics Foundation,Looker Studio,32.94
+FRC013,Sessions,False,False,True,True,True,161,Client 013,Analytics Foundation,Tableau,32.94
+FRC015,CAC,False,True,True,False,True,16,Client 015,Managed Performance,Looker Studio,32.89
+FRC036,CAC,False,False,True,True,True,158,Client 036,Growth Optimization,Looker Studio,32.78
+FRC026,Purchase Conversion Rate,False,False,True,True,True,157,Client 026,Growth Optimization,Looker Studio,32.72
+FRC023,Order Match Rate,False,True,True,False,True,13,Client 023,Growth Optimization,Excel Workbook,32.72
+FRC012,Purchase Conversion Rate,False,True,True,False,True,5,Client 012,Analytics Foundation,Excel Workbook,32.28
+FRC007,Sessions,False,False,True,True,True,148,Client 007,Managed Performance,Excel Workbook,32.22
+FRC026,Lead Submit Rate,True,False,True,False,False,73,Client 026,Growth Optimization,Looker Studio,32.06
+FRC019,Purchase Conversion Rate,True,False,True,False,False,68,Client 019,Growth Optimization,Looker Studio,31.78
+FRC005,Sessions,True,False,True,False,False,67,Client 005,Growth Optimization,Power BI,31.72
+FRC033,Purchase Conversion Rate,True,False,True,False,False,63,Client 033,Analytics Foundation,Tableau,31.5
+FRC011,CAC,True,False,True,False,False,56,Client 011,Managed Performance,Power BI,31.11
+FRC006,Revenue,True,False,True,False,False,54,Client 006,Growth Optimization,Excel Workbook,31.0
+FRC027,Revenue,False,False,False,False,True,88,Client 027,Managed Performance,Excel Workbook,30.89
+FRC009,Sessions,False,False,True,True,True,123,Client 009,Growth Optimization,Power BI,30.83
+FRC005,Refund Rate,True,False,True,False,False,50,Client 005,Growth Optimization,Power BI,30.78
+FRC028,Qualified Pipeline,True,False,True,False,False,50,Client 028,Growth Optimization,Looker Studio,30.78
+FRC022,Qualified Pipeline,True,False,True,False,False,46,Client 022,Growth Optimization,Looker Studio,30.56
+FRC018,Refund Rate,True,False,True,False,False,41,Client 018,Growth Optimization,Looker Studio,30.28
+FRC023,Lead Submit Rate,False,False,True,True,True,107,Client 023,Growth Optimization,Excel Workbook,29.94
+FRC006,Purchase Conversion Rate,True,False,True,False,False,34,Client 006,Growth Optimization,Excel Workbook,29.89
+FRC023,Revenue,False,False,False,False,True,69,Client 023,Growth Optimization,Excel Workbook,29.83
+FRC016,Dashboard Refresh SLA,True,False,True,False,False,30,Client 016,Growth Optimization,Looker Studio,29.67
+FRC012,Dashboard Refresh SLA,True,False,True,False,False,27,Client 012,Analytics Foundation,Excel Workbook,29.5
+FRC009,Qualified Pipeline,True,False,True,False,False,23,Client 009,Growth Optimization,Power BI,29.28
+FRC013,Refund Rate,True,False,True,False,False,20,Client 013,Analytics Foundation,Tableau,29.11
+FRC030,CAC,True,False,True,False,False,17,Client 030,Analytics Foundation,Tableau,28.94
+FRC015,Order Match Rate,False,True,True,False,False,89,Client 015,Managed Performance,Looker Studio,28.94
+FRC019,Qualified Pipeline,False,True,True,False,False,86,Client 019,Growth Optimization,Looker Studio,28.78
+FRC027,Purchase Conversion Rate,True,False,True,False,False,9,Client 027,Managed Performance,Excel Workbook,28.5
+FRC024,Order Match Rate,False,True,True,False,False,80,Client 024,Analytics Foundation,Power BI,28.44
+FRC027,Dashboard Refresh SLA,False,True,True,False,False,80,Client 027,Managed Performance,Excel Workbook,28.44
+FRC001,Order Match Rate,True,False,True,False,False,6,Client 001,Growth Optimization,Excel Workbook,28.33
+FRC019,Revenue,True,False,True,False,False,6,Client 019,Growth Optimization,Looker Studio,28.33
+FRC036,Lead Submit Rate,False,True,True,False,False,68,Client 036,Growth Optimization,Looker Studio,27.78
+FRC030,Qualified Pipeline,False,True,True,False,False,65,Client 030,Analytics Foundation,Tableau,27.61
+FRC008,Purchase Conversion Rate,False,True,True,False,False,60,Client 008,Growth Optimization,Looker Studio,27.33
+FRC002,Purchase Conversion Rate,False,True,True,False,False,53,Client 002,Growth Optimization,Looker Studio,26.94
+FRC002,Dashboard Refresh SLA,False,True,True,False,False,48,Client 002,Growth Optimization,Looker Studio,26.67
+FRC024,CAC,False,True,True,False,False,46,Client 024,Analytics Foundation,Power BI,26.56
+FRC007,Qualified Pipeline,False,True,True,False,False,44,Client 007,Managed Performance,Excel Workbook,26.44
+FRC019,Refund Rate,False,True,True,False,False,43,Client 019,Growth Optimization,Looker Studio,26.39
+FRC008,Refund Rate,False,False,False,False,True,4,Client 008,Growth Optimization,Looker Studio,26.22
+FRC013,Revenue,False,False,True,True,False,208,Client 013,Analytics Foundation,Tableau,26.0
+FRC030,Revenue,False,False,True,True,False,198,Client 030,Analytics Foundation,Tableau,26.0
+FRC013,Purchase Conversion Rate,False,False,True,True,False,181,Client 013,Analytics Foundation,Tableau,26.0
+FRC029,Sessions,False,False,True,True,False,184,Client 029,Analytics Foundation,Looker Studio,26.0
+FRC029,Dashboard Refresh SLA,False,False,True,True,False,189,Client 029,Analytics Foundation,Looker Studio,26.0
+FRC032,Purchase Conversion Rate,False,False,True,True,False,190,Client 032,Growth Optimization,Power BI,26.0
+FRC036,Dashboard Refresh SLA,False,False,True,True,False,181,Client 036,Growth Optimization,Looker Studio,26.0
+FRC032,Order Match Rate,False,False,True,True,False,181,Client 032,Growth Optimization,Power BI,26.0
+FRC015,Lead Submit Rate,False,False,True,True,False,199,Client 015,Managed Performance,Looker Studio,26.0
+FRC030,Dashboard Refresh SLA,False,False,True,True,False,198,Client 030,Analytics Foundation,Tableau,26.0
+FRC029,ROAS,False,False,True,True,False,208,Client 029,Analytics Foundation,Looker Studio,26.0
+FRC004,Sessions,False,False,True,True,False,196,Client 004,Managed Performance,Tableau,26.0
+FRC004,Order Match Rate,False,False,True,True,False,184,Client 004,Managed Performance,Tableau,26.0
+FRC021,Sessions,False,False,True,True,False,200,Client 021,Analytics Foundation,Looker Studio,26.0
+FRC027,ROAS,False,False,True,True,False,206,Client 027,Managed Performance,Excel Workbook,26.0
+FRC021,Dashboard Refresh SLA,False,False,True,True,False,185,Client 021,Analytics Foundation,Looker Studio,26.0
+FRC020,Purchase Conversion Rate,False,False,True,True,False,187,Client 020,Growth Optimization,Looker Studio,26.0
+FRC001,ROAS,False,False,True,True,False,206,Client 001,Growth Optimization,Excel Workbook,26.0
+FRC006,CAC,False,False,True,True,False,195,Client 006,Growth Optimization,Excel Workbook,26.0
+FRC017,Revenue,False,False,True,True,False,219,Client 017,Growth Optimization,Power BI,26.0
+FRC033,Sessions,False,False,True,True,False,182,Client 033,Analytics Foundation,Tableau,26.0
+FRC005,ROAS,False,False,True,True,False,211,Client 005,Growth Optimization,Power BI,26.0
+FRC032,Dashboard Refresh SLA,False,False,True,True,False,178,Client 032,Growth Optimization,Power BI,25.89
+FRC025,ROAS,False,True,True,False,False,31,Client 025,Analytics Foundation,Looker Studio,25.72
+FRC025,Refund Rate,False,True,True,False,False,30,Client 025,Analytics Foundation,Looker Studio,25.67
+FRC022,Dashboard Refresh SLA,False,False,True,True,False,171,Client 022,Growth Optimization,Looker Studio,25.5
+FRC020,Dashboard Refresh SLA,False,False,True,True,False,170,Client 020,Growth Optimization,Looker Studio,25.44
+FRC003,Qualified Pipeline,False,True,True,False,False,25,Client 003,Analytics Foundation,Tableau,25.39
+FRC008,Order Match Rate,False,True,True,False,False,25,Client 008,Growth Optimization,Looker Studio,25.39
+FRC025,Dashboard Refresh SLA,False,True,True,False,False,21,Client 025,Analytics Foundation,Looker Studio,25.17
+FRC003,Dashboard Refresh SLA,False,True,True,False,False,14,Client 003,Analytics Foundation,Tableau,24.78
+FRC004,Lead Submit Rate,False,False,True,True,False,153,Client 004,Managed Performance,Tableau,24.5
+FRC023,Purchase Conversion Rate,False,True,True,False,False,8,Client 023,Growth Optimization,Excel Workbook,24.44
+FRC020,Lead Submit Rate,False,False,True,True,False,149,Client 020,Growth Optimization,Looker Studio,24.28
+FRC008,Sessions,False,False,True,True,False,149,Client 008,Growth Optimization,Looker Studio,24.28
+FRC018,Lead Submit Rate,False,False,True,True,False,140,Client 018,Growth Optimization,Looker Studio,23.78
+FRC020,Qualified Pipeline,False,False,True,True,False,133,Client 020,Growth Optimization,Looker Studio,23.39
+FRC035,Revenue,False,False,True,True,False,126,Client 035,Growth Optimization,Looker Studio,23.0
+FRC026,Sessions,False,False,True,True,False,124,Client 026,Growth Optimization,Looker Studio,22.89
+FRC003,Purchase Conversion Rate,False,False,True,True,False,124,Client 003,Analytics Foundation,Tableau,22.89
+FRC012,Lead Submit Rate,False,False,True,True,False,123,Client 012,Analytics Foundation,Excel Workbook,22.83
+FRC028,Revenue,False,False,True,True,False,123,Client 028,Growth Optimization,Looker Studio,22.83
+FRC035,Qualified Pipeline,False,False,False,False,False,85,Client 035,Growth Optimization,Looker Studio,22.72
+FRC009,CAC,False,False,False,False,False,84,Client 009,Growth Optimization,Power BI,22.67
+FRC017,CAC,False,False,True,True,False,117,Client 017,Growth Optimization,Power BI,22.5
+FRC014,Sessions,False,False,False,False,False,80,Client 014,Growth Optimization,Power BI,22.44
+FRC034,Sessions,False,False,True,True,False,114,Client 034,Managed Performance,Tableau,22.33
+FRC036,Sessions,False,False,True,True,False,114,Client 036,Growth Optimization,Looker Studio,22.33
+FRC023,Dashboard Refresh SLA,False,False,True,True,False,111,Client 023,Growth Optimization,Excel Workbook,22.17
+FRC028,ROAS,False,False,False,False,False,72,Client 028,Growth Optimization,Looker Studio,22.0
+FRC022,Revenue,False,False,True,True,False,104,Client 022,Growth Optimization,Looker Studio,21.78
+FRC016,Revenue,False,False,True,True,False,103,Client 016,Growth Optimization,Looker Studio,21.72
+FRC012,Revenue,False,False,True,True,False,101,Client 012,Analytics Foundation,Excel Workbook,21.61
+FRC005,Purchase Conversion Rate,False,False,True,True,False,101,Client 005,Growth Optimization,Power BI,21.61
+FRC033,ROAS,False,False,True,True,False,98,Client 033,Analytics Foundation,Tableau,21.44
+FRC026,Order Match Rate,False,False,True,True,False,97,Client 026,Growth Optimization,Looker Studio,21.39
+FRC025,Lead Submit Rate,False,False,False,False,False,55,Client 025,Analytics Foundation,Looker Studio,21.06
+FRC021,Revenue,False,False,False,False,False,35,Client 021,Analytics Foundation,Looker Studio,19.94
+FRC010,Dashboard Refresh SLA,False,False,False,False,False,27,Client 010,Analytics Foundation,Power BI,19.5
+FRC018,ROAS,False,False,False,False,False,24,Client 018,Growth Optimization,Looker Studio,19.33
+FRC012,Order Match Rate,False,False,True,False,True,90,Client 012,Analytics Foundation,Excel Workbook,13.0
+FRC023,CAC,False,False,True,False,True,89,Client 023,Growth Optimization,Excel Workbook,12.94
+FRC027,Sessions,False,False,True,False,True,80,Client 027,Managed Performance,Excel Workbook,12.44
+FRC035,Order Match Rate,False,False,True,False,True,72,Client 035,Growth Optimization,Looker Studio,12.0
+FRC019,Dashboard Refresh SLA,False,False,True,False,True,56,Client 019,Growth Optimization,Looker Studio,11.11
+FRC028,Order Match Rate,False,False,True,False,True,46,Client 028,Growth Optimization,Looker Studio,10.56
+FRC032,Lead Submit Rate,False,False,True,False,True,45,Client 032,Growth Optimization,Power BI,10.5
+FRC019,Order Match Rate,False,False,True,False,True,36,Client 019,Growth Optimization,Looker Studio,10.0
+FRC031,Refund Rate,False,False,True,False,True,34,Client 031,Managed Performance,Excel Workbook,9.89
+FRC005,Lead Submit Rate,False,False,True,False,True,27,Client 005,Growth Optimization,Power BI,9.5
+FRC031,Qualified Pipeline,False,False,True,False,True,17,Client 031,Managed Performance,Excel Workbook,8.94
+FRC025,Sessions,False,False,True,False,True,14,Client 025,Analytics Foundation,Looker Studio,8.78
+FRC034,Qualified Pipeline,False,False,True,False,True,10,Client 034,Managed Performance,Tableau,8.56
+FRC021,Refund Rate,False,False,True,False,True,4,Client 021,Analytics Foundation,Looker Studio,8.22
+FRC003,Refund Rate,False,False,True,False,True,4,Client 003,Analytics Foundation,Tableau,8.22
+FRC016,Order Match Rate,False,False,True,False,False,90,Client 016,Growth Optimization,Looker Studio,5.0
+FRC011,Qualified Pipeline,False,False,True,False,False,87,Client 011,Managed Performance,Power BI,4.83
+FRC011,Lead Submit Rate,False,False,True,False,False,87,Client 011,Managed Performance,Power BI,4.83
+FRC016,ROAS,False,False,True,False,False,84,Client 016,Growth Optimization,Looker Studio,4.67
+FRC029,Lead Submit Rate,False,False,True,False,False,80,Client 029,Analytics Foundation,Looker Studio,4.44
+FRC014,Purchase Conversion Rate,False,False,True,False,False,78,Client 014,Growth Optimization,Power BI,4.33
+FRC026,Refund Rate,False,False,True,False,False,75,Client 026,Growth Optimization,Looker Studio,4.17
+FRC013,Order Match Rate,False,False,True,False,False,64,Client 013,Analytics Foundation,Tableau,3.56
+FRC020,Sessions,False,False,True,False,False,63,Client 020,Growth Optimization,Looker Studio,3.5
+FRC009,ROAS,False,False,True,False,False,61,Client 009,Growth Optimization,Power BI,3.39
+FRC033,Revenue,False,False,True,False,False,60,Client 033,Analytics Foundation,Tableau,3.33
+FRC014,Order Match Rate,False,False,True,False,False,53,Client 014,Growth Optimization,Power BI,2.94
+FRC028,Purchase Conversion Rate,False,False,True,False,False,49,Client 028,Growth Optimization,Looker Studio,2.72
+FRC024,Refund Rate,False,False,True,False,False,46,Client 024,Analytics Foundation,Power BI,2.56
+FRC012,CAC,False,False,True,False,False,45,Client 012,Analytics Foundation,Excel Workbook,2.5
+FRC010,Purchase Conversion Rate,False,False,True,False,False,41,Client 010,Analytics Foundation,Power BI,2.28
+FRC034,Order Match Rate,False,False,True,False,False,31,Client 034,Managed Performance,Tableau,1.72
+FRC002,ROAS,False,False,True,False,False,29,Client 002,Growth Optimization,Looker Studio,1.61
+FRC005,CAC,False,False,True,False,False,17,Client 005,Growth Optimization,Power BI,0.94
+FRC031,Dashboard Refresh SLA,False,False,True,False,False,12,Client 031,Managed Performance,Excel Workbook,0.67
+FRC018,Dashboard Refresh SLA,False,False,True,False,False,11,Client 018,Growth Optimization,Looker Studio,0.61

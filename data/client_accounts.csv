@@ -1,0 +1,37 @@
+client_id,client_name,industry,service_package,account_owner,primary_bi_tool,monthly_revenue_baseline,tracking_maturity_score,go_live_date
+FRC001,Client 001,Healthcare Services,Growth Optimization,Blake,Excel Workbook,82174.22,0.705,2024-02-16 00:00:00
+FRC002,Client 002,E-commerce,Growth Optimization,Devon,Looker Studio,115111.53,0.735,2025-03-24 00:00:00
+FRC003,Client 003,E-commerce,Analytics Foundation,Finley,Tableau,75110.48,0.534,2025-11-21 00:00:00
+FRC004,Client 004,Local Services,Managed Performance,Finley,Tableau,171545.71,0.889,2024-06-06 00:00:00
+FRC005,Client 005,E-commerce,Growth Optimization,Devon,Power BI,133107.5,0.514,2025-11-27 00:00:00
+FRC006,Client 006,E-commerce,Growth Optimization,Avery,Excel Workbook,95916.08,0.621,2024-07-13 00:00:00
+FRC007,Client 007,Fintech,Managed Performance,Blake,Excel Workbook,187765.79,0.667,2025-05-27 00:00:00
+FRC008,Client 008,Fintech,Growth Optimization,Finley,Looker Studio,93204.9,0.581,2025-04-04 00:00:00
+FRC009,Client 009,Education,Growth Optimization,Devon,Power BI,106448.06,0.63,2024-06-08 00:00:00
+FRC010,Client 010,Fintech,Analytics Foundation,Emerson,Power BI,72340.7,0.508,2025-08-12 00:00:00
+FRC011,Client 011,E-commerce,Managed Performance,Casey,Power BI,190310.12,0.908,2025-11-12 00:00:00
+FRC012,Client 012,E-commerce,Analytics Foundation,Casey,Excel Workbook,67282.73,0.49,2025-08-30 00:00:00
+FRC013,Client 013,E-commerce,Analytics Foundation,Blake,Tableau,57357.75,0.694,2025-06-30 00:00:00
+FRC014,Client 014,B2B SaaS,Growth Optimization,Emerson,Power BI,84824.16,0.726,2024-11-14 00:00:00
+FRC015,Client 015,E-commerce,Managed Performance,Casey,Looker Studio,129728.3,0.732,2025-07-18 00:00:00
+FRC016,Client 016,B2B SaaS,Growth Optimization,Finley,Looker Studio,70548.55,0.675,2025-12-30 00:00:00
+FRC017,Client 017,E-commerce,Growth Optimization,Finley,Power BI,97992.49,0.738,2024-04-20 00:00:00
+FRC018,Client 018,E-commerce,Growth Optimization,Emerson,Looker Studio,127428.51,0.567,2025-12-29 00:00:00
+FRC019,Client 019,B2B SaaS,Growth Optimization,Blake,Looker Studio,91618.73,0.685,2024-06-13 00:00:00
+FRC020,Client 020,E-commerce,Growth Optimization,Devon,Looker Studio,112958.75,0.636,2025-10-08 00:00:00
+FRC021,Client 021,E-commerce,Analytics Foundation,Avery,Looker Studio,59909.64,0.436,2024-12-06 00:00:00
+FRC022,Client 022,E-commerce,Growth Optimization,Finley,Looker Studio,139166.91,0.687,2024-08-25 00:00:00
+FRC023,Client 023,E-commerce,Growth Optimization,Casey,Excel Workbook,148924.89,0.731,2025-10-08 00:00:00
+FRC024,Client 024,B2B SaaS,Analytics Foundation,Finley,Power BI,70132.44,0.597,2024-04-04 00:00:00
+FRC025,Client 025,Fintech,Analytics Foundation,Emerson,Looker Studio,53261.51,0.563,2024-10-09 00:00:00
+FRC026,Client 026,Healthcare Services,Growth Optimization,Casey,Looker Studio,92643.27,0.714,2025-09-10 00:00:00
+FRC027,Client 027,B2B SaaS,Managed Performance,Casey,Excel Workbook,193876.25,0.798,2025-01-18 00:00:00
+FRC028,Client 028,B2B SaaS,Growth Optimization,Finley,Looker Studio,91311.23,0.63,2024-07-26 00:00:00
+FRC029,Client 029,B2B SaaS,Analytics Foundation,Devon,Looker Studio,64774.62,0.597,2025-11-24 00:00:00
+FRC030,Client 030,E-commerce,Analytics Foundation,Devon,Tableau,68970.96,0.601,2025-04-18 00:00:00
+FRC031,Client 031,Education,Managed Performance,Finley,Excel Workbook,198623.5,0.862,2024-10-21 00:00:00
+FRC032,Client 032,E-commerce,Growth Optimization,Blake,Power BI,152175.23,0.501,2024-12-16 00:00:00
+FRC033,Client 033,E-commerce,Analytics Foundation,Devon,Tableau,54872.46,0.647,2024-10-27 00:00:00
+FRC034,Client 034,E-commerce,Managed Performance,Avery,Tableau,203765.62,0.885,2025-08-21 00:00:00
+FRC035,Client 035,B2B SaaS,Growth Optimization,Avery,Looker Studio,57200.32,0.616,2024-12-07 00:00:00
+FRC036,Client 036,Fintech,Growth Optimization,Devon,Looker Studio,112994.25,0.554,2025-05-10 00:00:00

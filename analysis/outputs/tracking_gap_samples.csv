@@ -1,0 +1,151 @@
+check_id,client_id,event_date,event_name,check_type,source_platform,check_status,affected_events,root_cause,client_name,service_package,tracking_maturity_score
+GTM00936,FRC012,2026-03-09,qualified_call,tag_fires,GTM Web,fail,422,duplicate conversion,Client 012,Analytics Foundation,0.49
+GTM04469,FRC002,2026-02-05,add_to_cart,required_params,GTM Web,fail,408,consent gap,Client 002,Growth Optimization,0.735
+GTM00158,FRC022,2026-03-04,lead_submit,tag_fires,GTM Web,fail,407,consent gap,Client 022,Growth Optimization,0.687
+GTM00157,FRC022,2026-03-04,begin_checkout,order_match,GA4,fail,401,expected variance,Client 022,Growth Optimization,0.687
+GTM01016,FRC016,2026-03-16,page_view,order_match,Orders,fail,387,duplicate conversion,Client 016,Growth Optimization,0.675
+GTM02220,FRC023,2026-02-16,qualified_call,required_params,GA4,fail,379,lookup mismatch,Client 023,Growth Optimization,0.731
+GTM02467,FRC035,2026-03-22,add_to_cart,server_side_match,GTM Web,fail,362,expected variance,Client 035,Growth Optimization,0.616
+GTM03273,FRC021,2026-03-18,page_view,order_match,GTM Web,fail,359,duplicate conversion,Client 021,Analytics Foundation,0.436
+GTM04172,FRC007,2026-02-26,lead_submit,server_side_match,Orders,fail,358,missing parameter,Client 007,Managed Performance,0.667
+GTM02491,FRC015,2026-02-19,lead_submit,crm_match,CRM,fail,352,duplicate conversion,Client 015,Managed Performance,0.732
+GTM04610,FRC023,2026-03-24,lead_submit,required_params,Orders,fail,350,late import,Client 023,Growth Optimization,0.731
+GTM01076,FRC017,2026-02-07,lead_submit,tag_fires,GTM Server,fail,348,lookup mismatch,Client 017,Growth Optimization,0.738
+GTM01138,FRC010,2026-01-22,begin_checkout,required_params,Orders,fail,341,duplicate conversion,Client 010,Analytics Foundation,0.508
+GTM01075,FRC017,2026-02-07,page_view,crm_match,GA4,fail,340,expected variance,Client 017,Growth Optimization,0.738
+GTM00634,FRC017,2026-02-19,purchase,tag_fires,CRM,fail,338,expected variance,Client 017,Growth Optimization,0.738
+GTM01701,FRC008,2026-03-19,add_to_cart,required_params,GA4,fail,338,duplicate conversion,Client 008,Growth Optimization,0.581
+GTM03043,FRC017,2026-03-13,page_view,crm_match,GA4,fail,334,expected variance,Client 017,Growth Optimization,0.738
+GTM03907,FRC001,2026-02-21,purchase,server_side_match,GTM Web,fail,332,missing parameter,Client 001,Growth Optimization,0.705
+GTM01213,FRC011,2026-02-08,qualified_call,tag_fires,GTM Web,fail,330,expected variance,Client 011,Managed Performance,0.908
+GTM01749,FRC017,2026-03-15,purchase,crm_match,GTM Web,fail,328,late import,Client 017,Growth Optimization,0.738
+GTM01765,FRC007,2026-02-28,begin_checkout,order_match,Orders,fail,325,expected variance,Client 007,Managed Performance,0.667
+GTM01685,FRC030,2026-02-16,purchase,dedupe_key,CRM,fail,317,duplicate conversion,Client 030,Analytics Foundation,0.601
+GTM00093,FRC034,2026-01-27,page_view,order_match,CRM,fail,314,lookup mismatch,Client 034,Managed Performance,0.885
+GTM01990,FRC008,2026-02-08,add_to_cart,order_match,GTM Web,fail,313,late import,Client 008,Growth Optimization,0.581
+GTM03609,FRC012,2026-02-09,lead_submit,server_side_match,GA4,fail,313,expected variance,Client 012,Analytics Foundation,0.49
+GTM01702,FRC008,2026-03-19,page_view,crm_match,GTM Web,fail,307,late import,Client 008,Growth Optimization,0.581
+GTM01321,FRC015,2026-01-24,page_view,crm_match,GTM Server,fail,300,late import,Client 015,Managed Performance,0.732
+GTM01427,FRC017,2026-01-12,add_to_cart,server_side_match,CRM,fail,297,lookup mismatch,Client 017,Growth Optimization,0.738
+GTM00002,FRC023,2026-01-06,begin_checkout,required_params,Orders,fail,296,lookup mismatch,Client 023,Growth Optimization,0.731
+GTM00290,FRC010,2026-01-07,page_view,dedupe_key,GTM Server,fail,296,duplicate conversion,Client 010,Analytics Foundation,0.508
+GTM02968,FRC030,2026-02-01,lead_submit,tag_fires,Orders,fail,296,consent gap,Client 030,Analytics Foundation,0.601
+GTM01950,FRC026,2026-02-22,lead_submit,crm_match,GTM Web,fail,295,late import,Client 026,Growth Optimization,0.714
+GTM03477,FRC033,2026-02-16,begin_checkout,dedupe_key,GTM Web,fail,293,duplicate conversion,Client 033,Analytics Foundation,0.647
+GTM03683,FRC018,2026-02-10,qualified_call,server_side_match,GTM Server,fail,293,late import,Client 018,Growth Optimization,0.567
+GTM03509,FRC012,2026-03-18,page_view,dedupe_key,GTM Web,fail,290,late import,Client 012,Analytics Foundation,0.49
+GTM02965,FRC034,2026-02-25,add_to_cart,order_match,GTM Web,fail,289,lookup mismatch,Client 034,Managed Performance,0.885
+GTM01413,FRC019,2026-02-06,begin_checkout,crm_match,Orders,fail,288,expected variance,Client 019,Growth Optimization,0.685
+GTM01761,FRC020,2026-01-29,page_view,tag_fires,GTM Server,fail,287,expected variance,Client 020,Growth Optimization,0.636
+GTM02504,FRC003,2026-03-12,purchase,crm_match,GTM Server,fail,286,duplicate conversion,Client 003,Analytics Foundation,0.534
+GTM00001,FRC023,2026-01-06,begin_checkout,crm_match,CRM,fail,284,duplicate conversion,Client 023,Growth Optimization,0.731
+GTM02122,FRC031,2026-01-18,begin_checkout,required_params,GTM Web,fail,283,lookup mismatch,Client 031,Managed Performance,0.862
+GTM01077,FRC022,2026-03-24,page_view,order_match,Orders,fail,282,consent gap,Client 022,Growth Optimization,0.687
+GTM04008,FRC022,2026-03-04,add_to_cart,order_match,GA4,fail,282,missing parameter,Client 022,Growth Optimization,0.687
+GTM04660,FRC033,2026-01-29,page_view,required_params,GTM Web,fail,281,expected variance,Client 033,Analytics Foundation,0.647
+GTM00172,FRC021,2026-02-21,page_view,order_match,Orders,fail,279,duplicate conversion,Client 021,Analytics Foundation,0.436
+GTM03993,FRC016,2026-03-03,page_view,order_match,GTM Server,fail,278,duplicate conversion,Client 016,Growth Optimization,0.675
+GTM03027,FRC002,2026-01-19,purchase,server_side_match,Orders,fail,275,missing parameter,Client 002,Growth Optimization,0.735
+GTM03749,FRC005,2026-02-04,add_to_cart,tag_fires,CRM,fail,275,duplicate conversion,Client 005,Growth Optimization,0.514
+GTM04562,FRC021,2026-01-08,page_view,dedupe_key,Orders,fail,274,duplicate conversion,Client 021,Analytics Foundation,0.436
+GTM03051,FRC008,2026-03-22,purchase,dedupe_key,GTM Web,fail,272,expected variance,Client 008,Growth Optimization,0.581
+GTM03430,FRC017,2026-01-23,page_view,order_match,GTM Web,fail,272,late import,Client 017,Growth Optimization,0.738
+GTM01581,FRC027,2026-03-21,purchase,crm_match,GTM Web,fail,271,expected variance,Client 027,Managed Performance,0.798
+GTM02439,FRC015,2026-02-24,add_to_cart,dedupe_key,Orders,fail,266,late import,Client 015,Managed Performance,0.732
+GTM02706,FRC035,2026-02-09,add_to_cart,required_params,GTM Web,fail,266,expected variance,Client 035,Growth Optimization,0.616
+GTM03897,FRC013,2026-01-19,qualified_call,required_params,GTM Server,fail,265,missing parameter,Client 013,Analytics Foundation,0.694
+GTM02830,FRC030,2026-03-17,qualified_call,order_match,GA4,fail,264,expected variance,Client 030,Analytics Foundation,0.601
+GTM01944,FRC004,2026-01-06,add_to_cart,order_match,GTM Server,fail,263,late import,Client 004,Managed Performance,0.889
+GTM00281,FRC022,2026-01-21,page_view,tag_fires,GTM Web,fail,261,consent gap,Client 022,Growth Optimization,0.687
+GTM02309,FRC031,2026-03-20,page_view,required_params,GA4,fail,261,late import,Client 031,Managed Performance,0.862
+GTM03450,FRC001,2026-02-09,lead_submit,required_params,GA4,fail,260,late import,Client 001,Growth Optimization,0.705
+GTM04606,FRC002,2026-02-04,lead_submit,required_params,GTM Web,fail,260,late import,Client 002,Growth Optimization,0.735
+GTM01376,FRC034,2026-03-28,add_to_cart,tag_fires,Orders,fail,259,late import,Client 034,Managed Performance,0.885
+GTM04116,FRC020,2026-02-08,lead_submit,server_side_match,GTM Server,fail,259,duplicate conversion,Client 020,Growth Optimization,0.636
+GTM01986,FRC013,2026-01-05,qualified_call,server_side_match,CRM,fail,258,consent gap,Client 013,Analytics Foundation,0.694
+GTM03135,FRC018,2026-01-01,page_view,order_match,GA4,fail,257,missing parameter,Client 018,Growth Optimization,0.567
+GTM03155,FRC008,2026-02-11,page_view,order_match,Orders,fail,256,consent gap,Client 008,Growth Optimization,0.581
+GTM04289,FRC030,2026-03-23,page_view,required_params,Orders,fail,254,consent gap,Client 030,Analytics Foundation,0.601
+GTM04752,FRC001,2026-03-02,lead_submit,order_match,GA4,fail,254,consent gap,Client 001,Growth Optimization,0.705
+GTM00869,FRC028,2026-01-27,page_view,order_match,Orders,fail,253,expected variance,Client 028,Growth Optimization,0.63
+GTM04140,FRC013,2026-02-07,lead_submit,order_match,GTM Web,fail,253,lookup mismatch,Client 013,Analytics Foundation,0.694
+GTM01055,FRC005,2026-01-17,begin_checkout,required_params,GTM Server,fail,252,duplicate conversion,Client 005,Growth Optimization,0.514
+GTM04653,FRC028,2026-01-18,purchase,crm_match,GA4,fail,250,duplicate conversion,Client 028,Growth Optimization,0.63
+GTM01097,FRC035,2026-02-02,lead_submit,order_match,GTM Server,fail,249,late import,Client 035,Growth Optimization,0.616
+GTM02071,FRC008,2026-02-07,lead_submit,required_params,GTM Web,fail,248,expected variance,Client 008,Growth Optimization,0.581
+GTM03699,FRC020,2026-02-04,add_to_cart,required_params,Orders,fail,248,consent gap,Client 020,Growth Optimization,0.636
+GTM00173,FRC029,2026-01-25,lead_submit,server_side_match,GA4,fail,246,late import,Client 029,Analytics Foundation,0.597
+GTM03842,FRC013,2026-02-16,add_to_cart,tag_fires,GTM Web,fail,246,expected variance,Client 013,Analytics Foundation,0.694
+GTM03530,FRC015,2026-03-21,qualified_call,order_match,GTM Web,fail,242,missing parameter,Client 015,Managed Performance,0.732
+GTM00210,FRC009,2026-01-22,begin_checkout,tag_fires,GTM Web,fail,239,late import,Client 009,Growth Optimization,0.63
+GTM04115,FRC020,2026-02-08,lead_submit,order_match,GTM Web,fail,239,late import,Client 020,Growth Optimization,0.636
+GTM00114,FRC020,2026-03-11,add_to_cart,dedupe_key,GTM Web,fail,237,duplicate conversion,Client 020,Growth Optimization,0.636
+GTM03507,FRC012,2026-02-04,purchase,order_match,GTM Web,fail,237,consent gap,Client 012,Analytics Foundation,0.49
+GTM01218,FRC015,2026-03-29,purchase,crm_match,GA4,fail,236,consent gap,Client 015,Managed Performance,0.732
+GTM01417,FRC035,2026-03-23,qualified_call,order_match,CRM,fail,236,lookup mismatch,Client 035,Growth Optimization,0.616
+GTM01737,FRC006,2026-02-05,purchase,order_match,GTM Server,fail,235,missing parameter,Client 006,Growth Optimization,0.621
+GTM02167,FRC003,2026-03-03,page_view,crm_match,GTM Web,fail,235,lookup mismatch,Client 003,Analytics Foundation,0.534
+GTM04493,FRC020,2026-01-11,qualified_call,tag_fires,GTM Web,fail,235,expected variance,Client 020,Growth Optimization,0.636
+GTM01622,FRC008,2026-02-22,qualified_call,crm_match,GA4,fail,234,duplicate conversion,Client 008,Growth Optimization,0.581
+GTM01731,FRC010,2026-02-14,page_view,tag_fires,Orders,fail,234,lookup mismatch,Client 010,Analytics Foundation,0.508
+GTM03423,FRC035,2026-02-08,add_to_cart,required_params,GA4,fail,233,lookup mismatch,Client 035,Growth Optimization,0.616
+GTM00857,FRC007,2026-02-13,add_to_cart,order_match,GTM Web,fail,232,duplicate conversion,Client 007,Managed Performance,0.667
+GTM01503,FRC028,2026-02-20,qualified_call,server_side_match,Orders,fail,232,late import,Client 028,Growth Optimization,0.63
+GTM04459,FRC004,2026-02-25,lead_submit,dedupe_key,GA4,fail,232,missing parameter,Client 004,Managed Performance,0.889
+GTM04768,FRC034,2026-03-28,qualified_call,order_match,Orders,fail,231,late import,Client 034,Managed Performance,0.885
+GTM01513,FRC002,2026-03-03,add_to_cart,dedupe_key,GTM Web,fail,230,lookup mismatch,Client 002,Growth Optimization,0.735
+GTM03413,FRC022,2026-03-24,lead_submit,tag_fires,GTM Web,fail,229,lookup mismatch,Client 022,Growth Optimization,0.687
+GTM04773,FRC035,2026-03-26,add_to_cart,tag_fires,CRM,fail,229,duplicate conversion,Client 035,Growth Optimization,0.616
+GTM03959,FRC030,2026-01-03,add_to_cart,crm_match,CRM,fail,227,consent gap,Client 030,Analytics Foundation,0.601
+GTM01035,FRC027,2026-02-10,begin_checkout,order_match,GA4,fail,226,consent gap,Client 027,Managed Performance,0.798
+GTM00096,FRC033,2026-02-13,purchase,tag_fires,GTM Server,fail,225,lookup mismatch,Client 033,Analytics Foundation,0.647
+GTM02494,FRC021,2026-02-26,add_to_cart,order_match,CRM,fail,225,duplicate conversion,Client 021,Analytics Foundation,0.436
+GTM03424,FRC035,2026-02-08,page_view,crm_match,GTM Web,fail,225,late import,Client 035,Growth Optimization,0.616
+GTM03852,FRC010,2026-02-14,lead_submit,server_side_match,GTM Web,fail,224,late import,Client 010,Analytics Foundation,0.508
+GTM01436,FRC016,2026-03-31,qualified_call,crm_match,Orders,fail,223,duplicate conversion,Client 016,Growth Optimization,0.675
+GTM04421,FRC006,2026-03-27,add_to_cart,order_match,Orders,fail,223,expected variance,Client 006,Growth Optimization,0.621
+GTM03904,FRC013,2026-01-27,purchase,dedupe_key,GTM Web,fail,222,lookup mismatch,Client 013,Analytics Foundation,0.694
+GTM01103,FRC036,2026-01-18,add_to_cart,order_match,GA4,fail,220,consent gap,Client 036,Growth Optimization,0.554
+GTM04425,FRC003,2026-02-05,lead_submit,dedupe_key,GA4,fail,220,consent gap,Client 003,Analytics Foundation,0.534
+GTM01378,FRC017,2026-01-10,page_view,dedupe_key,Orders,fail,218,duplicate conversion,Client 017,Growth Optimization,0.738
+GTM04354,FRC019,2026-01-09,page_view,crm_match,GTM Web,fail,218,missing parameter,Client 019,Growth Optimization,0.685
+GTM00181,FRC021,2026-01-06,lead_submit,crm_match,GA4,fail,216,expected variance,Client 021,Analytics Foundation,0.436
+GTM02757,FRC036,2026-03-20,lead_submit,dedupe_key,Orders,fail,216,duplicate conversion,Client 036,Growth Optimization,0.554
+GTM03896,FRC017,2026-01-05,qualified_call,crm_match,GTM Web,fail,216,lookup mismatch,Client 017,Growth Optimization,0.738
+GTM00353,FRC001,2026-02-26,page_view,dedupe_key,GTM Web,fail,215,duplicate conversion,Client 001,Growth Optimization,0.705
+GTM00700,FRC012,2026-02-12,begin_checkout,required_params,CRM,fail,215,missing parameter,Client 012,Analytics Foundation,0.49
+GTM02459,FRC025,2026-03-28,page_view,crm_match,GTM Web,fail,215,late import,Client 025,Analytics Foundation,0.563
+GTM02609,FRC014,2026-03-07,page_view,order_match,CRM,fail,215,lookup mismatch,Client 014,Growth Optimization,0.726
+GTM02752,FRC015,2026-03-18,add_to_cart,required_params,GTM Web,fail,215,lookup mismatch,Client 015,Managed Performance,0.732
+GTM00354,FRC001,2026-02-26,lead_submit,order_match,CRM,fail,214,late import,Client 001,Growth Optimization,0.705
+GTM00793,FRC036,2026-03-21,add_to_cart,dedupe_key,GTM Server,fail,214,duplicate conversion,Client 036,Growth Optimization,0.554
+GTM01676,FRC021,2026-02-09,add_to_cart,server_side_match,GTM Server,fail,214,missing parameter,Client 021,Analytics Foundation,0.436
+GTM03303,FRC002,2026-02-25,qualified_call,order_match,GTM Web,fail,214,lookup mismatch,Client 002,Growth Optimization,0.735
+GTM00713,FRC023,2026-01-05,page_view,required_params,GTM Web,fail,213,lookup mismatch,Client 023,Growth Optimization,0.731
+GTM03078,FRC012,2026-02-18,purchase,order_match,GTM Web,fail,213,duplicate conversion,Client 012,Analytics Foundation,0.49
+GTM03534,FRC029,2026-02-04,purchase,crm_match,Orders,fail,212,missing parameter,Client 029,Analytics Foundation,0.597
+GTM04391,FRC030,2026-01-29,add_to_cart,crm_match,GTM Server,fail,212,late import,Client 030,Analytics Foundation,0.601
+GTM01429,FRC036,2026-01-13,page_view,server_side_match,Orders,fail,211,duplicate conversion,Client 036,Growth Optimization,0.554
+GTM03541,FRC016,2026-03-24,lead_submit,crm_match,GTM Web,fail,211,missing parameter,Client 016,Growth Optimization,0.675
+GTM03763,FRC036,2026-01-27,purchase,crm_match,GTM Server,fail,211,expected variance,Client 036,Growth Optimization,0.554
+GTM00112,FRC009,2026-03-15,page_view,order_match,GA4,fail,210,consent gap,Client 009,Growth Optimization,0.63
+GTM01404,FRC009,2026-01-12,add_to_cart,dedupe_key,GTM Server,fail,210,lookup mismatch,Client 009,Growth Optimization,0.63
+GTM01688,FRC018,2026-01-17,page_view,crm_match,GA4,fail,209,consent gap,Client 018,Growth Optimization,0.567
+GTM01746,FRC012,2026-01-14,begin_checkout,required_params,GTM Web,fail,209,lookup mismatch,Client 012,Analytics Foundation,0.49
+GTM03871,FRC002,2026-03-31,lead_submit,crm_match,GTM Server,fail,209,missing parameter,Client 002,Growth Optimization,0.735
+GTM00111,FRC009,2026-03-15,page_view,server_side_match,Orders,fail,207,lookup mismatch,Client 009,Growth Optimization,0.63
+GTM02189,FRC022,2026-02-10,purchase,tag_fires,GTM Web,fail,207,duplicate conversion,Client 022,Growth Optimization,0.687
+GTM00766,FRC023,2026-02-22,begin_checkout,tag_fires,GTM Server,fail,206,duplicate conversion,Client 023,Growth Optimization,0.731
+GTM02074,FRC031,2026-01-29,page_view,order_match,CRM,fail,206,missing parameter,Client 031,Managed Performance,0.862
+GTM04369,FRC008,2026-02-17,lead_submit,required_params,GTM Web,fail,206,late import,Client 008,Growth Optimization,0.581
+GTM04774,FRC035,2026-03-26,lead_submit,order_match,GTM Web,fail,206,late import,Client 035,Growth Optimization,0.616
+GTM02429,FRC010,2026-03-14,lead_submit,server_side_match,Orders,fail,205,consent gap,Client 010,Analytics Foundation,0.508
+GTM02657,FRC026,2026-02-09,lead_submit,crm_match,GTM Web,fail,205,missing parameter,Client 026,Growth Optimization,0.714
+GTM02719,FRC032,2026-02-08,page_view,crm_match,GTM Web,fail,205,expected variance,Client 032,Growth Optimization,0.501
+GTM03128,FRC005,2026-02-27,begin_checkout,server_side_match,Orders,fail,205,missing parameter,Client 005,Growth Optimization,0.514
+GTM00995,FRC014,2026-02-18,lead_submit,order_match,GTM Web,fail,204,expected variance,Client 014,Growth Optimization,0.726
+GTM02768,FRC006,2026-02-06,qualified_call,server_side_match,GA4,fail,204,missing parameter,Client 006,Growth Optimization,0.621
+GTM03662,FRC019,2026-03-27,page_view,required_params,GTM Web,fail,204,lookup mismatch,Client 019,Growth Optimization,0.685
+GTM03815,FRC020,2026-01-04,begin_checkout,crm_match,GTM Server,fail,204,late import,Client 020,Growth Optimization,0.636
+GTM03002,FRC006,2026-01-02,page_view,crm_match,GTM Web,fail,203,late import,Client 006,Growth Optimization,0.621
+GTM03232,FRC026,2026-03-27,begin_checkout,crm_match,CRM,fail,203,missing parameter,Client 026,Growth Optimization,0.714

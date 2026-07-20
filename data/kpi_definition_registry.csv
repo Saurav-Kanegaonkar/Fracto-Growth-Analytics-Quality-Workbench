@@ -1,0 +1,361 @@
+kpi_id,client_id,kpi_name,definition_state,lineage_state,refresh_cadence,owner_confirmed,last_reviewed_days,uses_excel_lookup
+KPI0001,FRC001,Sessions,approved,partial,daily,False,110,False
+KPI0002,FRC001,Lead Submit Rate,approved,partial,weekly,False,167,True
+KPI0003,FRC001,Purchase Conversion Rate,approved,partial,daily,True,153,False
+KPI0004,FRC001,ROAS,approved,mapped,daily,True,206,False
+KPI0005,FRC001,CAC,missing,partial,daily,False,46,False
+KPI0006,FRC001,Revenue,approved,unknown,weekly,False,13,False
+KPI0007,FRC001,Refund Rate,conflicting,partial,daily,True,182,True
+KPI0008,FRC001,Qualified Pipeline,conflicting,unknown,daily,True,130,True
+KPI0009,FRC001,Order Match Rate,draft,mapped,daily,True,6,False
+KPI0010,FRC001,Dashboard Refresh SLA,conflicting,partial,weekly,True,97,False
+KPI0011,FRC002,Sessions,conflicting,mapped,weekly,True,112,True
+KPI0012,FRC002,Lead Submit Rate,draft,unknown,monthly,True,145,False
+KPI0013,FRC002,Purchase Conversion Rate,approved,partial,weekly,True,53,False
+KPI0014,FRC002,ROAS,approved,mapped,daily,True,29,False
+KPI0015,FRC002,CAC,approved,partial,daily,True,111,False
+KPI0016,FRC002,Revenue,approved,partial,weekly,False,53,True
+KPI0017,FRC002,Refund Rate,approved,mapped,monthly,False,178,False
+KPI0018,FRC002,Qualified Pipeline,approved,partial,daily,True,182,False
+KPI0019,FRC002,Order Match Rate,approved,partial,daily,True,117,False
+KPI0020,FRC002,Dashboard Refresh SLA,approved,partial,daily,True,48,False
+KPI0021,FRC003,Sessions,draft,mapped,weekly,False,16,False
+KPI0022,FRC003,Lead Submit Rate,draft,mapped,monthly,False,200,False
+KPI0023,FRC003,Purchase Conversion Rate,approved,mapped,daily,True,124,False
+KPI0024,FRC003,ROAS,draft,mapped,daily,False,108,False
+KPI0025,FRC003,CAC,draft,partial,weekly,True,116,False
+KPI0026,FRC003,Revenue,draft,mapped,monthly,True,165,True
+KPI0027,FRC003,Refund Rate,approved,mapped,daily,True,4,True
+KPI0028,FRC003,Qualified Pipeline,approved,partial,daily,True,25,False
+KPI0029,FRC003,Order Match Rate,approved,partial,monthly,True,21,True
+KPI0030,FRC003,Dashboard Refresh SLA,approved,partial,weekly,True,14,False
+KPI0031,FRC004,Sessions,approved,mapped,weekly,True,196,False
+KPI0032,FRC004,Lead Submit Rate,approved,mapped,weekly,True,153,False
+KPI0033,FRC004,Purchase Conversion Rate,conflicting,mapped,daily,True,206,False
+KPI0034,FRC004,ROAS,draft,unknown,daily,False,204,False
+KPI0035,FRC004,CAC,approved,partial,daily,True,195,False
+KPI0036,FRC004,Revenue,conflicting,mapped,weekly,True,144,True
+KPI0037,FRC004,Refund Rate,approved,partial,daily,True,116,False
+KPI0038,FRC004,Qualified Pipeline,approved,partial,daily,False,184,False
+KPI0039,FRC004,Order Match Rate,approved,mapped,daily,True,184,False
+KPI0040,FRC004,Dashboard Refresh SLA,approved,partial,daily,False,45,True
+KPI0041,FRC005,Sessions,conflicting,mapped,weekly,True,67,False
+KPI0042,FRC005,Lead Submit Rate,approved,mapped,daily,True,27,True
+KPI0043,FRC005,Purchase Conversion Rate,approved,mapped,weekly,True,101,False
+KPI0044,FRC005,ROAS,approved,mapped,daily,True,211,False
+KPI0045,FRC005,CAC,approved,mapped,daily,True,17,False
+KPI0046,FRC005,Revenue,conflicting,mapped,daily,True,39,True
+KPI0047,FRC005,Refund Rate,conflicting,mapped,daily,True,50,False
+KPI0048,FRC005,Qualified Pipeline,draft,partial,weekly,True,129,False
+KPI0049,FRC005,Order Match Rate,conflicting,mapped,daily,True,177,False
+KPI0050,FRC005,Dashboard Refresh SLA,missing,unknown,weekly,True,68,True
+KPI0051,FRC006,Sessions,draft,mapped,daily,True,79,True
+KPI0052,FRC006,Lead Submit Rate,conflicting,mapped,daily,True,201,True
+KPI0053,FRC006,Purchase Conversion Rate,draft,mapped,daily,True,34,False
+KPI0054,FRC006,ROAS,approved,mapped,monthly,False,137,False
+KPI0055,FRC006,CAC,approved,mapped,monthly,True,195,False
+KPI0056,FRC006,Revenue,draft,mapped,daily,True,54,False
+KPI0057,FRC006,Refund Rate,approved,mapped,daily,True,191,True
+KPI0058,FRC006,Qualified Pipeline,approved,partial,daily,True,216,False
+KPI0059,FRC006,Order Match Rate,draft,mapped,daily,True,187,False
+KPI0060,FRC006,Dashboard Refresh SLA,approved,partial,daily,True,103,False
+KPI0061,FRC007,Sessions,approved,mapped,weekly,True,148,True
+KPI0062,FRC007,Lead Submit Rate,conflicting,unknown,weekly,True,53,False
+KPI0063,FRC007,Purchase Conversion Rate,approved,mapped,monthly,True,187,True
+KPI0064,FRC007,ROAS,missing,mapped,weekly,False,25,False
+KPI0065,FRC007,CAC,conflicting,mapped,weekly,True,143,False
+KPI0066,FRC007,Revenue,approved,partial,monthly,True,181,False
+KPI0067,FRC007,Refund Rate,approved,unknown,weekly,True,105,False
+KPI0068,FRC007,Qualified Pipeline,approved,unknown,monthly,True,44,False
+KPI0069,FRC007,Order Match Rate,draft,partial,daily,True,171,False
+KPI0070,FRC007,Dashboard Refresh SLA,missing,mapped,daily,True,156,False
+KPI0071,FRC008,Sessions,approved,mapped,daily,True,149,False
+KPI0072,FRC008,Lead Submit Rate,approved,partial,daily,True,116,False
+KPI0073,FRC008,Purchase Conversion Rate,approved,partial,monthly,True,60,False
+KPI0074,FRC008,ROAS,approved,mapped,weekly,True,209,True
+KPI0075,FRC008,CAC,draft,partial,daily,True,39,False
+KPI0076,FRC008,Revenue,approved,mapped,weekly,False,97,True
+KPI0077,FRC008,Refund Rate,approved,mapped,weekly,False,4,True
+KPI0078,FRC008,Qualified Pipeline,approved,mapped,monthly,False,139,False
+KPI0079,FRC008,Order Match Rate,approved,partial,weekly,True,25,False
+KPI0080,FRC008,Dashboard Refresh SLA,draft,mapped,daily,True,74,True
+KPI0081,FRC009,Sessions,approved,mapped,daily,True,123,True
+KPI0082,FRC009,Lead Submit Rate,conflicting,mapped,weekly,True,181,False
+KPI0083,FRC009,Purchase Conversion Rate,draft,mapped,daily,True,208,False
+KPI0084,FRC009,ROAS,approved,mapped,weekly,True,61,False
+KPI0085,FRC009,CAC,approved,mapped,weekly,False,84,False
+KPI0086,FRC009,Revenue,draft,partial,daily,True,52,True
+KPI0087,FRC009,Refund Rate,draft,mapped,daily,False,14,False
+KPI0088,FRC009,Qualified Pipeline,missing,mapped,weekly,True,23,False
+KPI0089,FRC009,Order Match Rate,conflicting,mapped,monthly,True,142,False
+KPI0090,FRC009,Dashboard Refresh SLA,approved,partial,daily,True,208,True
+KPI0091,FRC010,Sessions,missing,partial,daily,False,114,False
+KPI0092,FRC010,Lead Submit Rate,missing,mapped,weekly,False,178,False
+KPI0093,FRC010,Purchase Conversion Rate,approved,mapped,weekly,True,41,False
+KPI0094,FRC010,ROAS,approved,mapped,weekly,False,110,False
+KPI0095,FRC010,CAC,missing,mapped,daily,False,184,False
+KPI0096,FRC010,Revenue,approved,partial,monthly,False,44,True
+KPI0097,FRC010,Refund Rate,draft,unknown,monthly,True,185,True
+KPI0098,FRC010,Qualified Pipeline,approved,partial,daily,True,72,True
+KPI0099,FRC010,Order Match Rate,approved,unknown,daily,False,17,False
+KPI0100,FRC010,Dashboard Refresh SLA,approved,mapped,daily,False,27,False
+KPI0101,FRC011,Sessions,approved,partial,monthly,True,145,False
+KPI0102,FRC011,Lead Submit Rate,approved,mapped,daily,True,87,False
+KPI0103,FRC011,Purchase Conversion Rate,draft,partial,weekly,True,66,False
+KPI0104,FRC011,ROAS,approved,partial,weekly,True,203,False
+KPI0105,FRC011,CAC,draft,mapped,daily,True,56,False
+KPI0106,FRC011,Revenue,approved,partial,daily,True,166,False
+KPI0107,FRC011,Refund Rate,conflicting,mapped,daily,True,146,False
+KPI0108,FRC011,Qualified Pipeline,approved,mapped,monthly,True,87,False
+KPI0109,FRC011,Order Match Rate,approved,unknown,monthly,True,115,False
+KPI0110,FRC011,Dashboard Refresh SLA,conflicting,mapped,monthly,True,178,False
+KPI0111,FRC012,Sessions,draft,mapped,daily,True,105,True
+KPI0112,FRC012,Lead Submit Rate,approved,mapped,monthly,True,123,False
+KPI0113,FRC012,Purchase Conversion Rate,approved,partial,weekly,True,5,True
+KPI0114,FRC012,ROAS,missing,mapped,daily,False,37,False
+KPI0115,FRC012,CAC,approved,mapped,daily,True,45,False
+KPI0116,FRC012,Revenue,approved,mapped,daily,True,101,False
+KPI0117,FRC012,Refund Rate,approved,partial,daily,True,157,False
+KPI0118,FRC012,Qualified Pipeline,missing,mapped,daily,True,108,False
+KPI0119,FRC012,Order Match Rate,approved,mapped,daily,True,90,True
+KPI0120,FRC012,Dashboard Refresh SLA,conflicting,mapped,daily,True,27,False
+KPI0121,FRC013,Sessions,approved,mapped,weekly,True,161,True
+KPI0122,FRC013,Lead Submit Rate,conflicting,unknown,weekly,False,193,False
+KPI0123,FRC013,Purchase Conversion Rate,approved,mapped,daily,True,181,False
+KPI0124,FRC013,ROAS,draft,mapped,weekly,False,138,False
+KPI0125,FRC013,CAC,conflicting,mapped,daily,False,74,False
+KPI0126,FRC013,Revenue,approved,mapped,weekly,True,208,False
+KPI0127,FRC013,Refund Rate,draft,mapped,daily,True,20,False
+KPI0128,FRC013,Qualified Pipeline,approved,partial,weekly,True,203,True
+KPI0129,FRC013,Order Match Rate,approved,mapped,daily,True,64,False
+KPI0130,FRC013,Dashboard Refresh SLA,draft,partial,daily,True,202,False
+KPI0131,FRC014,Sessions,approved,mapped,daily,False,80,False
+KPI0132,FRC014,Lead Submit Rate,missing,mapped,daily,True,101,False
+KPI0133,FRC014,Purchase Conversion Rate,approved,mapped,daily,True,78,False
+KPI0134,FRC014,ROAS,approved,partial,daily,True,64,True
+KPI0135,FRC014,CAC,conflicting,partial,daily,True,88,False
+KPI0136,FRC014,Revenue,draft,unknown,daily,False,32,False
+KPI0137,FRC014,Refund Rate,draft,mapped,daily,True,118,True
+KPI0138,FRC014,Qualified Pipeline,approved,partial,weekly,True,107,False
+KPI0139,FRC014,Order Match Rate,approved,mapped,weekly,True,53,False
+KPI0140,FRC014,Dashboard Refresh SLA,draft,mapped,daily,True,135,True
+KPI0141,FRC015,Sessions,conflicting,unknown,weekly,False,81,False
+KPI0142,FRC015,Lead Submit Rate,approved,mapped,weekly,True,199,False
+KPI0143,FRC015,Purchase Conversion Rate,approved,partial,weekly,False,198,False
+KPI0144,FRC015,ROAS,approved,partial,weekly,True,149,False
+KPI0145,FRC015,CAC,approved,unknown,daily,True,16,True
+KPI0146,FRC015,Revenue,conflicting,mapped,weekly,False,46,False
+KPI0147,FRC015,Refund Rate,draft,mapped,weekly,True,175,False
+KPI0148,FRC015,Qualified Pipeline,conflicting,partial,daily,True,172,False
+KPI0149,FRC015,Order Match Rate,approved,partial,weekly,True,89,False
+KPI0150,FRC015,Dashboard Refresh SLA,draft,unknown,daily,True,137,False
+KPI0151,FRC016,Sessions,approved,mapped,weekly,False,102,False
+KPI0152,FRC016,Lead Submit Rate,approved,partial,daily,True,176,False
+KPI0153,FRC016,Purchase Conversion Rate,draft,mapped,daily,False,69,True
+KPI0154,FRC016,ROAS,approved,mapped,weekly,True,84,False
+KPI0155,FRC016,CAC,draft,unknown,daily,True,185,True
+KPI0156,FRC016,Revenue,approved,mapped,daily,True,103,False
+KPI0157,FRC016,Refund Rate,conflicting,mapped,weekly,True,115,False
+KPI0158,FRC016,Qualified Pipeline,approved,partial,daily,True,210,True
+KPI0159,FRC016,Order Match Rate,approved,mapped,weekly,True,90,False
+KPI0160,FRC016,Dashboard Refresh SLA,conflicting,mapped,daily,True,30,False
+KPI0161,FRC017,Sessions,conflicting,mapped,daily,True,185,False
+KPI0162,FRC017,Lead Submit Rate,approved,partial,weekly,False,40,True
+KPI0163,FRC017,Purchase Conversion Rate,draft,mapped,weekly,True,166,True
+KPI0164,FRC017,ROAS,draft,mapped,weekly,True,115,False
+KPI0165,FRC017,CAC,approved,mapped,monthly,True,117,False
+KPI0166,FRC017,Revenue,approved,mapped,daily,True,219,False
+KPI0167,FRC017,Refund Rate,approved,unknown,daily,True,147,False
+KPI0168,FRC017,Qualified Pipeline,approved,partial,daily,True,157,False
+KPI0169,FRC017,Order Match Rate,conflicting,partial,weekly,True,80,False
+KPI0170,FRC017,Dashboard Refresh SLA,missing,partial,weekly,False,117,True
+KPI0171,FRC018,Sessions,draft,mapped,daily,False,100,False
+KPI0172,FRC018,Lead Submit Rate,approved,mapped,daily,True,140,False
+KPI0173,FRC018,Purchase Conversion Rate,draft,partial,weekly,True,115,False
+KPI0174,FRC018,ROAS,approved,mapped,daily,False,24,False
+KPI0175,FRC018,CAC,draft,mapped,daily,False,20,False
+KPI0176,FRC018,Revenue,approved,partial,monthly,True,147,False
+KPI0177,FRC018,Refund Rate,draft,mapped,daily,True,41,False
+KPI0178,FRC018,Qualified Pipeline,draft,unknown,monthly,True,193,False
+KPI0179,FRC018,Order Match Rate,approved,partial,weekly,True,198,False
+KPI0180,FRC018,Dashboard Refresh SLA,approved,mapped,daily,True,11,False
+KPI0181,FRC019,Sessions,approved,unknown,weekly,True,100,False
+KPI0182,FRC019,Lead Submit Rate,approved,partial,daily,True,216,False
+KPI0183,FRC019,Purchase Conversion Rate,conflicting,mapped,daily,True,68,False
+KPI0184,FRC019,ROAS,draft,mapped,daily,True,158,False
+KPI0185,FRC019,CAC,conflicting,unknown,weekly,True,65,False
+KPI0186,FRC019,Revenue,draft,mapped,daily,True,6,False
+KPI0187,FRC019,Refund Rate,approved,partial,daily,True,43,False
+KPI0188,FRC019,Qualified Pipeline,approved,partial,daily,True,86,False
+KPI0189,FRC019,Order Match Rate,approved,mapped,weekly,True,36,True
+KPI0190,FRC019,Dashboard Refresh SLA,approved,mapped,daily,True,56,True
+KPI0191,FRC020,Sessions,approved,mapped,monthly,True,63,False
+KPI0192,FRC020,Lead Submit Rate,approved,mapped,daily,True,149,False
+KPI0193,FRC020,Purchase Conversion Rate,approved,mapped,daily,True,187,False
+KPI0194,FRC020,ROAS,draft,partial,daily,False,113,False
+KPI0195,FRC020,CAC,approved,mapped,monthly,False,191,False
+KPI0196,FRC020,Revenue,approved,unknown,daily,True,77,True
+KPI0197,FRC020,Refund Rate,approved,unknown,monthly,True,42,True
+KPI0198,FRC020,Qualified Pipeline,approved,mapped,daily,True,133,False
+KPI0199,FRC020,Order Match Rate,approved,mapped,daily,False,188,False
+KPI0200,FRC020,Dashboard Refresh SLA,approved,mapped,monthly,True,170,False
+KPI0201,FRC021,Sessions,approved,mapped,weekly,True,200,False
+KPI0202,FRC021,Lead Submit Rate,draft,partial,weekly,False,150,False
+KPI0203,FRC021,Purchase Conversion Rate,missing,mapped,daily,False,181,False
+KPI0204,FRC021,ROAS,missing,partial,daily,True,166,False
+KPI0205,FRC021,CAC,approved,unknown,monthly,True,103,False
+KPI0206,FRC021,Revenue,approved,mapped,daily,False,35,False
+KPI0207,FRC021,Refund Rate,approved,mapped,daily,True,4,True
+KPI0208,FRC021,Qualified Pipeline,approved,partial,daily,False,78,False
+KPI0209,FRC021,Order Match Rate,draft,mapped,weekly,True,89,False
+KPI0210,FRC021,Dashboard Refresh SLA,approved,mapped,weekly,True,185,False
+KPI0211,FRC022,Sessions,missing,partial,daily,True,147,False
+KPI0212,FRC022,Lead Submit Rate,missing,mapped,weekly,False,24,False
+KPI0213,FRC022,Purchase Conversion Rate,approved,partial,daily,False,6,False
+KPI0214,FRC022,ROAS,draft,partial,monthly,True,132,True
+KPI0215,FRC022,CAC,draft,mapped,daily,True,91,False
+KPI0216,FRC022,Revenue,approved,mapped,daily,True,104,False
+KPI0217,FRC022,Refund Rate,approved,partial,weekly,False,36,True
+KPI0218,FRC022,Qualified Pipeline,draft,mapped,weekly,True,46,False
+KPI0219,FRC022,Order Match Rate,conflicting,unknown,weekly,True,183,False
+KPI0220,FRC022,Dashboard Refresh SLA,approved,mapped,daily,True,171,False
+KPI0221,FRC023,Sessions,draft,mapped,weekly,True,114,False
+KPI0222,FRC023,Lead Submit Rate,approved,mapped,weekly,True,107,True
+KPI0223,FRC023,Purchase Conversion Rate,approved,partial,daily,True,8,False
+KPI0224,FRC023,ROAS,approved,partial,weekly,True,149,False
+KPI0225,FRC023,CAC,approved,mapped,daily,True,89,True
+KPI0226,FRC023,Revenue,approved,mapped,monthly,False,69,True
+KPI0227,FRC023,Refund Rate,approved,mapped,daily,True,187,True
+KPI0228,FRC023,Qualified Pipeline,conflicting,mapped,daily,True,193,False
+KPI0229,FRC023,Order Match Rate,approved,partial,weekly,True,13,True
+KPI0230,FRC023,Dashboard Refresh SLA,approved,mapped,weekly,True,111,False
+KPI0231,FRC024,Sessions,conflicting,mapped,weekly,True,94,False
+KPI0232,FRC024,Lead Submit Rate,approved,partial,daily,True,164,False
+KPI0233,FRC024,Purchase Conversion Rate,draft,partial,daily,True,112,True
+KPI0234,FRC024,ROAS,draft,mapped,daily,False,160,False
+KPI0235,FRC024,CAC,approved,partial,daily,True,46,False
+KPI0236,FRC024,Revenue,approved,unknown,daily,False,191,False
+KPI0237,FRC024,Refund Rate,approved,mapped,weekly,True,46,False
+KPI0238,FRC024,Qualified Pipeline,conflicting,mapped,weekly,True,116,False
+KPI0239,FRC024,Order Match Rate,approved,partial,daily,True,80,False
+KPI0240,FRC024,Dashboard Refresh SLA,conflicting,partial,daily,True,186,False
+KPI0241,FRC025,Sessions,approved,mapped,daily,True,14,True
+KPI0242,FRC025,Lead Submit Rate,approved,mapped,daily,False,55,False
+KPI0243,FRC025,Purchase Conversion Rate,conflicting,partial,daily,True,214,False
+KPI0244,FRC025,ROAS,approved,partial,monthly,True,31,False
+KPI0245,FRC025,CAC,approved,unknown,daily,False,152,False
+KPI0246,FRC025,Revenue,missing,unknown,daily,True,61,True
+KPI0247,FRC025,Refund Rate,approved,partial,weekly,True,30,False
+KPI0248,FRC025,Qualified Pipeline,conflicting,mapped,weekly,False,130,False
+KPI0249,FRC025,Order Match Rate,draft,mapped,daily,True,126,False
+KPI0250,FRC025,Dashboard Refresh SLA,approved,partial,daily,True,21,False
+KPI0251,FRC026,Sessions,approved,mapped,daily,True,124,False
+KPI0252,FRC026,Lead Submit Rate,missing,mapped,monthly,True,73,False
+KPI0253,FRC026,Purchase Conversion Rate,approved,mapped,daily,True,157,True
+KPI0254,FRC026,ROAS,approved,partial,monthly,True,22,True
+KPI0255,FRC026,CAC,draft,mapped,weekly,False,61,False
+KPI0256,FRC026,Revenue,approved,partial,daily,False,155,False
+KPI0257,FRC026,Refund Rate,approved,mapped,daily,True,75,False
+KPI0258,FRC026,Qualified Pipeline,draft,partial,monthly,True,168,False
+KPI0259,FRC026,Order Match Rate,approved,mapped,weekly,True,97,False
+KPI0260,FRC026,Dashboard Refresh SLA,conflicting,partial,monthly,True,72,False
+KPI0261,FRC027,Sessions,approved,mapped,daily,True,80,True
+KPI0262,FRC027,Lead Submit Rate,missing,mapped,monthly,False,209,True
+KPI0263,FRC027,Purchase Conversion Rate,draft,mapped,daily,True,9,False
+KPI0264,FRC027,ROAS,approved,mapped,monthly,True,206,False
+KPI0265,FRC027,CAC,draft,mapped,daily,False,146,False
+KPI0266,FRC027,Revenue,approved,mapped,weekly,False,88,True
+KPI0267,FRC027,Refund Rate,missing,partial,weekly,True,180,False
+KPI0268,FRC027,Qualified Pipeline,approved,partial,daily,True,170,True
+KPI0269,FRC027,Order Match Rate,approved,partial,daily,False,207,False
+KPI0270,FRC027,Dashboard Refresh SLA,approved,partial,monthly,True,80,False
+KPI0271,FRC028,Sessions,draft,mapped,daily,True,124,False
+KPI0272,FRC028,Lead Submit Rate,approved,partial,daily,True,89,True
+KPI0273,FRC028,Purchase Conversion Rate,approved,mapped,daily,True,49,False
+KPI0274,FRC028,ROAS,approved,mapped,daily,False,72,False
+KPI0275,FRC028,CAC,missing,mapped,weekly,True,173,True
+KPI0276,FRC028,Revenue,approved,mapped,daily,True,123,False
+KPI0277,FRC028,Refund Rate,draft,partial,daily,False,207,False
+KPI0278,FRC028,Qualified Pipeline,missing,mapped,weekly,True,50,False
+KPI0279,FRC028,Order Match Rate,approved,mapped,weekly,True,46,True
+KPI0280,FRC028,Dashboard Refresh SLA,draft,mapped,daily,True,137,False
+KPI0281,FRC029,Sessions,approved,mapped,daily,True,184,False
+KPI0282,FRC029,Lead Submit Rate,approved,mapped,weekly,True,80,False
+KPI0283,FRC029,Purchase Conversion Rate,conflicting,mapped,daily,True,118,False
+KPI0284,FRC029,ROAS,approved,mapped,monthly,True,208,False
+KPI0285,FRC029,CAC,conflicting,mapped,daily,True,52,True
+KPI0286,FRC029,Revenue,approved,partial,daily,True,113,False
+KPI0287,FRC029,Refund Rate,missing,partial,daily,True,162,False
+KPI0288,FRC029,Qualified Pipeline,conflicting,mapped,daily,True,136,False
+KPI0289,FRC029,Order Match Rate,draft,mapped,daily,True,215,False
+KPI0290,FRC029,Dashboard Refresh SLA,approved,mapped,daily,True,189,False
+KPI0291,FRC030,Sessions,draft,mapped,daily,False,81,False
+KPI0292,FRC030,Lead Submit Rate,approved,partial,weekly,True,211,False
+KPI0293,FRC030,Purchase Conversion Rate,approved,partial,daily,True,219,True
+KPI0294,FRC030,ROAS,approved,mapped,daily,True,172,True
+KPI0295,FRC030,CAC,conflicting,mapped,daily,True,17,False
+KPI0296,FRC030,Revenue,approved,mapped,weekly,True,198,False
+KPI0297,FRC030,Refund Rate,draft,mapped,daily,True,149,False
+KPI0298,FRC030,Qualified Pipeline,approved,partial,weekly,True,65,False
+KPI0299,FRC030,Order Match Rate,conflicting,partial,daily,True,127,False
+KPI0300,FRC030,Dashboard Refresh SLA,approved,mapped,weekly,True,198,False
+KPI0301,FRC031,Sessions,approved,partial,weekly,True,216,False
+KPI0302,FRC031,Lead Submit Rate,approved,partial,daily,True,211,True
+KPI0303,FRC031,Purchase Conversion Rate,approved,unknown,monthly,True,129,False
+KPI0304,FRC031,ROAS,approved,partial,daily,True,154,False
+KPI0305,FRC031,CAC,draft,partial,daily,True,180,False
+KPI0306,FRC031,Revenue,approved,mapped,daily,True,200,True
+KPI0307,FRC031,Refund Rate,approved,mapped,daily,True,34,True
+KPI0308,FRC031,Qualified Pipeline,approved,mapped,daily,True,17,True
+KPI0309,FRC031,Order Match Rate,missing,mapped,daily,True,70,True
+KPI0310,FRC031,Dashboard Refresh SLA,approved,mapped,weekly,True,12,False
+KPI0311,FRC032,Sessions,missing,mapped,weekly,True,97,False
+KPI0312,FRC032,Lead Submit Rate,approved,mapped,daily,True,45,True
+KPI0313,FRC032,Purchase Conversion Rate,approved,mapped,daily,True,190,False
+KPI0314,FRC032,ROAS,missing,mapped,daily,True,212,False
+KPI0315,FRC032,CAC,missing,partial,weekly,True,126,False
+KPI0316,FRC032,Revenue,approved,partial,daily,True,206,False
+KPI0317,FRC032,Refund Rate,conflicting,partial,daily,True,59,False
+KPI0318,FRC032,Qualified Pipeline,conflicting,partial,monthly,True,209,False
+KPI0319,FRC032,Order Match Rate,approved,mapped,daily,True,181,False
+KPI0320,FRC032,Dashboard Refresh SLA,approved,mapped,monthly,True,178,False
+KPI0321,FRC033,Sessions,approved,mapped,daily,True,182,False
+KPI0322,FRC033,Lead Submit Rate,approved,partial,weekly,False,205,False
+KPI0323,FRC033,Purchase Conversion Rate,draft,mapped,daily,True,63,False
+KPI0324,FRC033,ROAS,approved,mapped,daily,True,98,False
+KPI0325,FRC033,CAC,draft,mapped,daily,True,152,False
+KPI0326,FRC033,Revenue,approved,mapped,daily,True,60,False
+KPI0327,FRC033,Refund Rate,draft,mapped,daily,False,168,False
+KPI0328,FRC033,Qualified Pipeline,conflicting,partial,daily,True,209,False
+KPI0329,FRC033,Order Match Rate,draft,mapped,daily,False,205,False
+KPI0330,FRC033,Dashboard Refresh SLA,approved,unknown,daily,True,183,True
+KPI0331,FRC034,Sessions,approved,mapped,daily,True,114,False
+KPI0332,FRC034,Lead Submit Rate,conflicting,mapped,daily,True,202,False
+KPI0333,FRC034,Purchase Conversion Rate,draft,partial,daily,True,87,False
+KPI0334,FRC034,ROAS,draft,unknown,daily,True,62,False
+KPI0335,FRC034,CAC,missing,partial,daily,False,209,False
+KPI0336,FRC034,Revenue,approved,unknown,daily,True,125,False
+KPI0337,FRC034,Refund Rate,draft,partial,monthly,True,84,False
+KPI0338,FRC034,Qualified Pipeline,approved,mapped,daily,True,10,True
+KPI0339,FRC034,Order Match Rate,approved,mapped,daily,True,31,False
+KPI0340,FRC034,Dashboard Refresh SLA,approved,unknown,weekly,False,88,False
+KPI0341,FRC035,Sessions,approved,mapped,weekly,False,159,False
+KPI0342,FRC035,Lead Submit Rate,conflicting,partial,daily,False,81,False
+KPI0343,FRC035,Purchase Conversion Rate,approved,unknown,monthly,True,41,True
+KPI0344,FRC035,ROAS,draft,mapped,monthly,True,133,False
+KPI0345,FRC035,CAC,conflicting,partial,weekly,True,62,False
+KPI0346,FRC035,Revenue,approved,mapped,daily,True,126,False
+KPI0347,FRC035,Refund Rate,conflicting,mapped,daily,True,113,True
+KPI0348,FRC035,Qualified Pipeline,approved,mapped,weekly,False,85,False
+KPI0349,FRC035,Order Match Rate,approved,mapped,daily,True,72,True
+KPI0350,FRC035,Dashboard Refresh SLA,approved,partial,weekly,True,171,True
+KPI0351,FRC036,Sessions,approved,mapped,monthly,True,114,False
+KPI0352,FRC036,Lead Submit Rate,approved,partial,daily,True,68,False
+KPI0353,FRC036,Purchase Conversion Rate,missing,mapped,monthly,True,106,True
+KPI0354,FRC036,ROAS,approved,unknown,daily,False,50,False
+KPI0355,FRC036,CAC,approved,mapped,daily,True,158,True
+KPI0356,FRC036,Revenue,approved,partial,daily,False,17,False
+KPI0357,FRC036,Refund Rate,draft,mapped,daily,True,60,True
+KPI0358,FRC036,Qualified Pipeline,draft,mapped,monthly,True,151,True
+KPI0359,FRC036,Order Match Rate,draft,mapped,daily,True,136,False
+KPI0360,FRC036,Dashboard Refresh SLA,approved,mapped,daily,True,181,False
